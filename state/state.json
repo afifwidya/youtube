@@ -2,20 +2,20 @@
   "version": 1,
   "queries": {
     "personal-finance|long": {
-      "lastRun": "2026-11-27",
-      "idx": 9
+      "lastRun": "2026-11-30",
+      "idx": 10
     },
     "investing-stocks|long": {
-      "lastRun": "2026-11-27",
-      "idx": 9
+      "lastRun": "2026-11-30",
+      "idx": 10
     },
     "real-estate-investing|long": {
-      "lastRun": "2026-11-27",
-      "idx": 9
+      "lastRun": "2026-11-30",
+      "idx": 10
     },
     "side-hustles|long": {
-      "lastRun": "2026-11-27",
-      "idx": 9
+      "lastRun": "2026-11-30",
+      "idx": 10
     },
     "business-case-studies|long": {
       "lastRun": "2026-11-28",
@@ -130,48 +130,48 @@
       "idx": 9
     },
     "nature-wildlife|long": {
-      "lastRun": "2026-11-27",
-      "idx": 8
+      "lastRun": "2026-11-30",
+      "idx": 9
     },
     "animal-facts|long": {
-      "lastRun": "2026-11-27",
-      "idx": 8
+      "lastRun": "2026-11-30",
+      "idx": 9
     },
     "dinosaurs-prehistory|long": {
-      "lastRun": "2026-11-27",
-      "idx": 8
+      "lastRun": "2026-11-30",
+      "idx": 9
     },
     "engineering|long": {
-      "lastRun": "2026-11-27",
-      "idx": 8
+      "lastRun": "2026-11-30",
+      "idx": 9
     },
     "aviation|long": {
-      "lastRun": "2026-11-27",
-      "idx": 8
+      "lastRun": "2026-11-30",
+      "idx": 9
     },
     "motivation|long": {
-      "lastRun": "2026-11-27",
-      "idx": 8
+      "lastRun": "2026-11-30",
+      "idx": 9
     },
     "health-wellness|long": {
-      "lastRun": "2026-11-27",
-      "idx": 8
+      "lastRun": "2026-11-30",
+      "idx": 9
     },
     "sleep-ambient|long": {
-      "lastRun": "2026-11-27",
-      "idx": 8
+      "lastRun": "2026-11-30",
+      "idx": 9
     },
     "lofi-study-music|long": {
-      "lastRun": "2026-11-27",
-      "idx": 8
+      "lastRun": "2026-11-30",
+      "idx": 9
     },
     "top-10-facts|long": {
-      "lastRun": "2026-11-27",
-      "idx": 8
+      "lastRun": "2026-11-30",
+      "idx": 9
     },
     "gaming-lore|long": {
-      "lastRun": "2026-11-27",
-      "idx": 8
+      "lastRun": "2026-11-30",
+      "idx": 9
     },
     "personal-finance|short": {
       "lastRun": "2026-11-29",
@@ -182,36 +182,36 @@
       "idx": 8
     },
     "real-estate-investing|short": {
-      "lastRun": "2026-11-26",
-      "idx": 7
+      "lastRun": "2026-11-30",
+      "idx": 8
     },
     "side-hustles|short": {
-      "lastRun": "2026-11-26",
-      "idx": 7
+      "lastRun": "2026-11-30",
+      "idx": 8
     },
     "business-case-studies|short": {
-      "lastRun": "2026-11-26",
-      "idx": 7
+      "lastRun": "2026-11-30",
+      "idx": 8
     },
     "economics-explained|short": {
-      "lastRun": "2026-11-26",
-      "idx": 7
+      "lastRun": "2026-11-30",
+      "idx": 8
     },
     "tax-strategy|short": {
-      "lastRun": "2026-11-26",
-      "idx": 7
+      "lastRun": "2026-11-30",
+      "idx": 8
     },
     "ai-tools|short": {
-      "lastRun": "2026-11-26",
-      "idx": 7
+      "lastRun": "2026-11-30",
+      "idx": 8
     },
     "ai-news|short": {
-      "lastRun": "2026-11-26",
-      "idx": 7
+      "lastRun": "2026-11-30",
+      "idx": 8
     },
     "tech-explainers|short": {
-      "lastRun": "2026-11-26",
-      "idx": 7
+      "lastRun": "2026-11-30",
+      "idx": 8
     },
     "faceless-channel-growth|short": {
       "lastRun": "2026-11-27",
@@ -338,56 +338,56 @@
       "idx": 7
     },
     "robotics-humanoids|short": {
-      "lastRun": "2026-11-26",
-      "idx": 6
+      "lastRun": "2026-11-30",
+      "idx": 7
     },
     "archival-restoration|short": {
-      "lastRun": "2026-11-26",
-      "idx": 6
+      "lastRun": "2026-11-30",
+      "idx": 7
     },
     "motivation|short": {
-      "lastRun": "2026-11-26",
-      "idx": 6
+      "lastRun": "2026-11-30",
+      "idx": 7
     },
     "health-wellness|short": {
-      "lastRun": "2026-11-26",
-      "idx": 6
+      "lastRun": "2026-11-30",
+      "idx": 7
     },
     "sleep-ambient|short": {
-      "lastRun": "2026-11-26",
-      "idx": 6
+      "lastRun": "2026-11-30",
+      "idx": 7
     },
     "lofi-study-music|short": {
-      "lastRun": "2026-11-26",
-      "idx": 6
+      "lastRun": "2026-11-30",
+      "idx": 7
     },
     "top-10-facts|short": {
-      "lastRun": "2026-11-26",
-      "idx": 6
+      "lastRun": "2026-11-30",
+      "idx": 7
     },
     "gaming-lore|short": {
-      "lastRun": "2026-11-26",
-      "idx": 6
+      "lastRun": "2026-11-30",
+      "idx": 7
     },
     "ev-green-tech|long": {
-      "lastRun": "2026-11-27",
-      "idx": 7
+      "lastRun": "2026-11-30",
+      "idx": 8
     },
     "travel-guides|long": {
-      "lastRun": "2026-11-27",
-      "idx": 7
+      "lastRun": "2026-11-30",
+      "idx": 8
     },
     "hands-only-cooking|long": {
-      "lastRun": "2026-11-27",
-      "idx": 7
+      "lastRun": "2026-11-30",
+      "idx": 8
     },
     "ev-green-tech|short": {
       "lastRun": "2026-11-27",
       "idx": 6
     },
     "travel-guides|short": {
-      "lastRun": "2026-11-26",
-      "idx": 6
+      "lastRun": "2026-11-30",
+      "idx": 7
     },
     "hands-only-cooking|short": {
       "lastRun": "2026-11-28",
@@ -430,16 +430,16 @@
       "idx": 6
     },
     "hyper-casual-mobile-gameplay|short": {
-      "lastRun": "2026-11-26",
-      "idx": 5
+      "lastRun": "2026-11-30",
+      "idx": 6
     },
     "guided-prayers|short": {
       "lastRun": "2026-11-27",
       "idx": 5
     },
     "drone-light-shows|short": {
-      "lastRun": "2026-11-26",
-      "idx": 5
+      "lastRun": "2026-11-30",
+      "idx": 6
     },
     "cybersecurity-tips|long": {
       "lastRun": "2026-11-28",
@@ -486,8 +486,8 @@
       "idx": 5
     },
     "prediction-markets-explained|short": {
-      "lastRun": "2026-11-26",
-      "idx": 4
+      "lastRun": "2026-11-30",
+      "idx": 5
     },
     "kids-songs-lullabies|long": {
       "lastRun": "2026-11-29",
@@ -530,12 +530,12 @@
       "idx": 4
     },
     "remote-work-digital-nomad|short": {
-      "lastRun": "2026-11-26",
-      "idx": 3
+      "lastRun": "2026-11-30",
+      "idx": 4
     },
     "digital-minimalism|short": {
-      "lastRun": "2026-11-26",
-      "idx": 3
+      "lastRun": "2026-11-30",
+      "idx": 4
     },
     "rail-explainers|long": {
       "lastRun": "2026-11-28",
@@ -586,7 +586,7 @@
         "real-estate-investing"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-26"
     },
     "UCfMEz1FHN9aQNY2Gtt1BGXw": {
@@ -594,7 +594,7 @@
         "personal-finance"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-26"
     },
     "UCLKvIYLsQISgd0FTl6OdF0A": {
@@ -603,7 +603,7 @@
         "motivation"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-26"
     },
     "UCW0sZThq7_waAZrIirO9YIg": {
@@ -622,7 +622,7 @@
         "tax-strategy"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-26"
     },
     "UC9TwYQOO9mAxoF4v8ZioySg": {
@@ -630,7 +630,7 @@
         "personal-finance"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-24",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-26"
     },
     "UCoMdktPbSTixAyNGwb-UYkQ": {
@@ -640,7 +640,7 @@
         "ai-news"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-26"
     },
     "UCEAAzv2OBqxsSczKJ2QZyGQ": {
@@ -650,7 +650,7 @@
         "trading-app-tutorials"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-26"
     },
     "UCYyaQsm2HyneP9CsIOdihBw": {
@@ -658,7 +658,7 @@
         "personal-finance"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-21",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-26"
     },
     "UCPWR5XIxqtwJM10eMXHtrLA": {
@@ -666,7 +666,7 @@
         "personal-finance"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-21",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-26"
     },
     "UCbWW7i7KnwQfqp6HFg1diFw": {
@@ -687,7 +687,7 @@
         "motivation"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-26"
     },
     "UCPs8w9f1gqe4BqkbI-9wTnw": {
@@ -697,7 +697,7 @@
         "ai-news"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-26",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-26"
     },
     "UC2tHVZt2H06GJgMrrkuvdzw": {
@@ -706,7 +706,7 @@
         "rail-explainers"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-26"
     },
     "UC455CVrb9L8CmaKodZaIKAA": {
@@ -715,7 +715,7 @@
         "rail-explainers"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-26"
     },
     "UCyhrkh-tjYcBaxRPD2Qp3oA": {
@@ -731,7 +731,7 @@
         "personal-finance"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-21",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-26"
     },
     "UChiofp_leIyBYw6LESTjeJQ": {
@@ -781,7 +781,7 @@
         "personal-finance"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-21",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-26"
     },
     "UCQJpSeC0_ugxh9GT4ZURHIA": {
@@ -789,7 +789,7 @@
         "personal-finance"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-26"
     },
     "UC_nc5PYKkbMUg8eN2X4JXTA": {
@@ -797,7 +797,7 @@
         "personal-finance"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-21",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-26"
     },
     "UCht20FQcvP8KATxdKAxJL8A": {
@@ -875,7 +875,7 @@
         "economics-explained"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-26"
     },
     "UCKVtBpONPhVWez_0X-yVCOw": {
@@ -892,7 +892,7 @@
         "investing-stocks"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-26"
     },
     "UCigUBIf-zt_DA6xyOQtq2WA": {
@@ -901,7 +901,7 @@
         "tax-strategy"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-26"
     },
     "UCJwKCyEIFHwUOPQQ-4kC1Zw": {
@@ -917,7 +917,7 @@
         "investing-stocks"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-21",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-26"
     },
     "UCknLrEdhRCp1aegoMqRaCZg": {
@@ -931,7 +931,7 @@
         "nature-wildlife"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-26"
     },
     "UCfdNM3NAhaBOXCafH7krzrA": {
@@ -948,7 +948,7 @@
         "investing-stocks"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-24",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-26"
     },
     "UCUMccND2H_CVS0dMZKCPCXA": {
@@ -956,7 +956,7 @@
         "investing-stocks"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-26"
     },
     "UC2MU9phoTYy5sigZCkrvwiw": {
@@ -974,7 +974,7 @@
         "geopolitics"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-26"
     },
     "UCVgO39Bk5sMo66-6o6Spn6Q": {
@@ -983,7 +983,7 @@
         "real-estate-investing"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-26"
     },
     "UCJBtZsbKrhEJh09pnqYAB-g": {
@@ -1010,7 +1010,7 @@
         "geopolitics"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-26"
     },
     "UC2ojq-nuP8ceeHqiroeKhBA": {
@@ -1039,7 +1039,7 @@
         "tax-strategy"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-26"
     },
     "UCKop7_gs7xq5tbrDDYuplhA": {
@@ -1088,7 +1088,7 @@
         "investing-stocks"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-21",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-26"
     },
     "UCwAdQUuPT6laN-AQR17fe1g": {
@@ -1096,7 +1096,7 @@
         "investing-stocks"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-26"
     },
     "UCyYkUq0qMNP-ea7LEvspkug": {
@@ -1132,7 +1132,7 @@
         "science-explainers"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-26"
     },
     "UCcnwa6E4BwDJKeATB6tqmsQ": {
@@ -1156,7 +1156,7 @@
         "real-estate-investing"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-24",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-26"
     },
     "UCWahu7-uoeJpMjPyCk21Wxw": {
@@ -1164,7 +1164,7 @@
         "real-estate-investing"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-26"
     },
     "UCS6SES6btXx2tVFzWy4oToA": {
@@ -1180,7 +1180,7 @@
         "real-estate-investing"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-26"
     },
     "UC3vnHYOJk10ixaOrbgEhvLQ": {
@@ -1188,7 +1188,7 @@
         "real-estate-investing"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-26"
     },
     "UCvqttS8EzhRq2YWg03qKRCQ": {
@@ -1197,7 +1197,7 @@
         "economics-explained"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-26"
     },
     "UCUUlw3anBIkbW9W44Y-eURw": {
@@ -1214,7 +1214,7 @@
         "real-estate-investing"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-26"
     },
     "UCKkJ6AzefsMCvvaR5YY2hxA": {
@@ -1222,7 +1222,7 @@
         "real-estate-investing"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-26"
     },
     "UCGfZNwSj3NbvZY6mateZ0Nw": {
@@ -1263,7 +1263,7 @@
         "trading-app-tutorials"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-24",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-26"
     },
     "UCgCh-2AfEBtWrNBC2OoNQYg": {
@@ -1295,7 +1295,7 @@
         "real-estate-investing"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-26"
     },
     "UCxv9T8da7658T9R8LQT_3PQ": {
@@ -1312,7 +1312,7 @@
         "real-estate-investing"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-26"
     },
     "UCg7SdPRs4dyy0trvwy-g_5w": {
@@ -1352,7 +1352,7 @@
         "side-hustles"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-26"
     },
     "UC2y7t1yh3Gr7kUGA9MbqIVg": {
@@ -1362,7 +1362,7 @@
         "remote-work-digital-nomad"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-26"
     },
     "UCggPd3Vf9ooG2r4I_ZNWBzA": {
@@ -1378,7 +1378,7 @@
         "side-hustles"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-26"
     },
     "UCAgpONKAH237nr3IF_rWVlA": {
@@ -1394,7 +1394,7 @@
         "side-hustles"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-26"
     },
     "UCtH6Vum0T0y0wI3URAnvR4w": {
@@ -1458,7 +1458,7 @@
         "side-hustles"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-27"
     },
     "UCyWN-BnWSKeHEnNOYvvpNnA": {
@@ -1467,7 +1467,7 @@
         "ai-tools"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-27"
     },
     "UCwHZNWLHHT9RlW4F80a9byQ": {
@@ -1523,7 +1523,7 @@
         "side-hustles"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-27"
     },
     "UCrxY6VUQCwahf4mRsCFrzxQ": {
@@ -1539,7 +1539,7 @@
         "side-hustles"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-27"
     },
     "UCYKwtzEUK4mfpZpvl8u2QTg": {
@@ -1579,7 +1579,7 @@
         "side-hustles"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-27"
     },
     "UCF50P3pc9zD7ou9IVo8w5sQ": {
@@ -2041,7 +2041,7 @@
         "geopolitics"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-27"
     },
     "UCGaOkbpMXx4j07kxQYpxFDA": {
@@ -2301,7 +2301,7 @@
         "motivation"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-27"
     },
     "UCxLzvFAUbpdNUIh0hGsEH0w": {
@@ -2317,7 +2317,7 @@
         "ai-tools"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-27"
     },
     "UCrJrY9gMcbRL2APnFCXiuBQ": {
@@ -2325,7 +2325,7 @@
         "ai-tools"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-27"
     },
     "UCjzWsRM05uCgkSEELJZWciA": {
@@ -2335,7 +2335,7 @@
         "trading-app-tutorials"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-27"
     },
     "UCT2xzagsBVtStUCA2ulvKmQ": {
@@ -2364,7 +2364,7 @@
         "trading-app-tutorials"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-27"
     },
     "UClXAalunTPaX1YV185DWUeg": {
@@ -2434,7 +2434,7 @@
         "ai-tools"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-24",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-27"
     },
     "UCOEs9Tr-cPBVNOV0i3Oxt4A": {
@@ -2560,7 +2560,7 @@
         "faceless-channel-growth"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-27"
     },
     "UCde0vB0fTwC8AT3sJofFV0w": {
@@ -2578,7 +2578,7 @@
         "ai-tools"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-27"
     },
     "UCHN1Bey32UXz1tTVjBwi3Mw": {
@@ -2622,7 +2622,7 @@
         "robotics-humanoids"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-27"
     },
     "UC0_M9eztZvetcyLAb5f-o5w": {
@@ -2662,7 +2662,7 @@
         "robotics-humanoids"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-27"
     },
     "UCeY0bbntWzzVIaj2z3QigXg": {
@@ -2670,7 +2670,7 @@
         "ai-news"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-27"
     },
     "UCpJ7ZS8hK-IOeciv952Xhug": {
@@ -2686,7 +2686,7 @@
         "ai-news"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-27"
     },
     "UCOFl0wDeBMSBbK3jNJQHHFg": {
@@ -2719,7 +2719,7 @@
         "prediction-markets-explained"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-27"
     },
     "UCq18eeL7D9Vd8DhjMcLh9QQ": {
@@ -2899,7 +2899,7 @@
         "tech-explainers"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-27"
     },
     "UCdBBptBPE-abHuzeOchWzsQ": {
@@ -3148,7 +3148,7 @@
         "faceless-channel-growth"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-27"
     },
     "UCJVQPoLnshQOheaxDivRoUA": {
@@ -3629,7 +3629,7 @@
         "military-ww2"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-28"
     },
     "UCxWv9cTWKDJseXXW8DT7AqQ": {
@@ -3700,7 +3700,7 @@
         "dinosaurs-prehistory"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-24",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-28"
     },
     "UCX2qrDWqe2YAo7xykOjhGAQ": {
@@ -3744,7 +3744,7 @@
         "aviation"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-28"
     },
     "UC39jphb_m0Cv6MHHWGyP8iQ": {
@@ -3879,7 +3879,7 @@
         "nature-wildlife"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-28"
     },
     "UC1dOKYhF4KTPd3oVftgEM6A": {
@@ -3991,7 +3991,7 @@
         "top-10-facts"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-24",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-28"
     },
     "UCUo1iQtUpFirf2I607cXQYw": {
@@ -4284,7 +4284,7 @@
         "dark-history"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-29"
     },
     "UCgRCNbM4tBQ8GL-PYNiSwCQ": {
@@ -4642,7 +4642,7 @@
         "aviation"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-29"
     },
     "UCR_Rx-_hcmZpmPKNhQrCYuA": {
@@ -4987,7 +4987,7 @@
         "top-10-facts"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-26",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-29"
     },
     "UCPeV_edzioRFAO87tOezO5g": {
@@ -5717,7 +5717,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-29",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCxCZUG9iBM6De2apZUIsnPA": {
       "nicheIds": [
@@ -5725,7 +5725,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-06",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCYCVm1aN33HYdLs66DHw_ow": {
       "nicheIds": [
@@ -5733,7 +5733,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-23",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCABe2FgVNv2hgBeMu2mySVg": {
       "nicheIds": [
@@ -5741,7 +5741,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-29",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCjCyScML7ZuDT_Y2p1sDqeQ": {
       "nicheIds": [
@@ -5749,7 +5749,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-29",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCER0mWFjdSlSP8R1B12WhKA": {
       "nicheIds": [
@@ -5757,7 +5757,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-29",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCpgLZyh7bsXrfNwCOCr2uhA": {
       "nicheIds": [
@@ -5765,7 +5765,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-11",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCx85ZP1xEd-1ZkAbRdH_IgQ": {
       "nicheIds": [
@@ -5773,7 +5773,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-29",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCiQdPaZoDgYCMlJpgSCIeYw": {
       "nicheIds": [
@@ -5782,7 +5782,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-29",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCBhpkEdG1AZqtov9BztAX2w": {
       "nicheIds": [
@@ -5790,7 +5790,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-26",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCycscz3_WrYZc5W2_f6enxQ": {
       "nicheIds": [
@@ -5798,7 +5798,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-29",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCROF04i2FozU64jLi3TKWvw": {
       "nicheIds": [
@@ -5806,7 +5806,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-23",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCLKI0chw5s8edFWlWA2D-qw": {
       "nicheIds": [
@@ -5814,7 +5814,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-29",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCi5kSELjaJWmnBKPXkTcxsA": {
       "nicheIds": [
@@ -5822,7 +5822,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-29",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCzgFEJs33g1qx3Qg7zqK_kA": {
       "nicheIds": [
@@ -5830,7 +5830,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-29",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCt1Q5-B0E6ckWbj2blEubnQ": {
       "nicheIds": [
@@ -5838,7 +5838,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-29",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCDVhAmEXRKrJLTsKSAF-hBQ": {
       "nicheIds": [
@@ -5846,7 +5846,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-23",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCPtPyb4VvaNqjkbL_tSVFVA": {
       "nicheIds": [
@@ -5854,7 +5854,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-29",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCVZGsPOf2WZOp6ZysPOgCWA": {
       "nicheIds": [
@@ -5862,7 +5862,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-29",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCO2GGozSQM0un-3c4SgW3Ww": {
       "nicheIds": [
@@ -5870,7 +5870,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-11",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCP9yQLVp08P6UTpuIA_7aMw": {
       "nicheIds": [
@@ -5878,7 +5878,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-29",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCFGjZVRPYVGfJzdOSrUzrdQ": {
       "nicheIds": [
@@ -5886,7 +5886,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-29",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UC-mfn4ibOC5ewLcpmgl0C4g": {
       "nicheIds": [
@@ -5894,7 +5894,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-29",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UC-LSJoU6bhWWpQRd8Irm7fA": {
       "nicheIds": [
@@ -5902,7 +5902,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-23",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCRO9WRwvX6PAU-Pi0uyX1LQ": {
       "nicheIds": [
@@ -5910,7 +5910,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-11",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCb0ps9eCp0y6yP1Xg4sDDFw": {
       "nicheIds": [
@@ -5918,7 +5918,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-11",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UC5bzZabINYhVhiD8CbmaeFQ": {
       "nicheIds": [
@@ -5926,7 +5926,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-29",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UC3ypnIXMFRu69CAim2QaDPw": {
       "nicheIds": [
@@ -5934,7 +5934,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-17",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCdBppUV183m8dQ3RYygns-Q": {
       "nicheIds": [
@@ -5942,7 +5942,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-29",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCNaq5Jh4SQ1oBAjhQ0KPhoA": {
       "nicheIds": [
@@ -5950,15 +5950,15 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-11",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCb1Ti1WKPauPpXkYKVHNpsw": {
       "nicheIds": [
         "rise-and-fall"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-29",
-      "lastFetched": "2026-11-24"
+      "lastSeen": "2026-11-30",
+      "lastFetched": "2026-11-30"
     },
     "UCp1hRBGoDHKSn4HiHIzkXAw": {
       "nicheIds": [
@@ -5966,7 +5966,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-29",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCv_fJkSAAXAiUQi8BlB_hgw": {
       "nicheIds": [
@@ -5974,7 +5974,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-29",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UC8t5I0joFuaInR9oNPKjpyQ": {
       "nicheIds": [
@@ -5982,7 +5982,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-29",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCg9f8MtjZKXh6n-zi3_ev3w": {
       "nicheIds": [
@@ -5990,7 +5990,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-28",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCc4iZPz1PmGJ0-opWkZqnLA": {
       "nicheIds": [
@@ -5998,7 +5998,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-29",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UC2Tx4iyQ1B6O0y-WkbswB9w": {
       "nicheIds": [
@@ -6006,7 +6006,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-23",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCMIFV0Lib-LR4ZfhQb_tTfg": {
       "nicheIds": [
@@ -6014,7 +6014,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-23",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCQMyhrt92_8XM0KgZH6VnRg": {
       "nicheIds": [
@@ -6022,7 +6022,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-29",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCdJWSUcim5IfrGW-f0RPPlQ": {
       "nicheIds": [
@@ -6030,7 +6030,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-29",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCd70hYfEImqTVgoJQQ7zUSw": {
       "nicheIds": [
@@ -6038,7 +6038,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-29",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCEJ_nncDU4wInCyVg2pl_Lw": {
       "nicheIds": [
@@ -6046,7 +6046,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-29",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCdwcTtJL4ialJUQ-PH0cMbA": {
       "nicheIds": [
@@ -6054,7 +6054,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-23",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCo5Ejx9Gcik8BxSk3qMzvyg": {
       "nicheIds": [
@@ -6062,7 +6062,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-29",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCLJH_3E8jcrUsWoGFPd1vuA": {
       "nicheIds": [
@@ -6070,7 +6070,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-29",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCiWr7KZseNvxGolmJRTos5g": {
       "nicheIds": [
@@ -6078,7 +6078,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-17",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCVXKabRhXSQXh_U0au5JSzQ": {
       "nicheIds": [
@@ -6086,7 +6086,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-29",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCRmnt09hfWo6hD574tLVVDQ": {
       "nicheIds": [
@@ -6094,7 +6094,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-29",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCYOfoV7p5AK_fOFqBDRWk_g": {
       "nicheIds": [
@@ -6102,7 +6102,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-29",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UC-SJ6nODDmufqBzPBwCvYvQ": {
       "nicheIds": [
@@ -6110,8 +6110,8 @@
         "dinosaurs-prehistory"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-21",
-      "lastFetched": "2026-11-24"
+      "lastSeen": "2026-11-30",
+      "lastFetched": "2026-11-30"
     },
     "UCj5RwDivLksanrNvkW0FB4w": {
       "nicheIds": [
@@ -6119,7 +6119,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-29",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCkO3uAmES7hmFfLOBRgzY_Q": {
       "nicheIds": [
@@ -6127,7 +6127,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-29",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UC6aW-wtJ9tXvRv1YyyJt1ZQ": {
       "nicheIds": [
@@ -6135,7 +6135,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-06",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCC_0vyFTKk1Nlodo4QsiQkw": {
       "nicheIds": [
@@ -6144,7 +6144,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-29",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCCpb8o_jAirEAuUElKGkajA": {
       "nicheIds": [
@@ -6152,7 +6152,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-06",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCBi2mrWuNuyYy4gbM6fU18Q": {
       "nicheIds": [
@@ -6160,7 +6160,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-29",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCaWd5_7JhbQBe4dknZhsHJg": {
       "nicheIds": [
@@ -6170,8 +6170,8 @@
         "gaming-lore"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-29",
-      "lastFetched": "2026-11-24"
+      "lastSeen": "2026-11-30",
+      "lastFetched": "2026-11-30"
     },
     "UCAksyQw6LlPRw-rYhEPADMA": {
       "nicheIds": [
@@ -6180,7 +6180,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-29",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCxCluSnDKJmDiamvRTArf5g": {
       "nicheIds": [
@@ -6188,7 +6188,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-29",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCOJWZNVqzFT4D4i2_oKSpfQ": {
       "nicheIds": [
@@ -6196,7 +6196,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-11",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCl4fcTbf_9G1qBnQGIT1EQQ": {
       "nicheIds": [
@@ -6204,7 +6204,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-11",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UC08wrceRCWhajGG4udhETww": {
       "nicheIds": [
@@ -6212,7 +6212,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-29",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCbKJgQUeItVY5uwVsxX0COA": {
       "nicheIds": [
@@ -6220,7 +6220,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-06",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCE2606prvXQc_noEqKxVJXA": {
       "nicheIds": [
@@ -6228,7 +6228,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-29",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCpVW99-ivcN5UlYeJSDbgsQ": {
       "nicheIds": [
@@ -6236,7 +6236,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-29",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCCj956IF62FbT7Gouszaj9w": {
       "nicheIds": [
@@ -6244,7 +6244,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-29",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCTrabzzY-VIj9u0xeq3rkuw": {
       "nicheIds": [
@@ -6252,7 +6252,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-29",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCpud6IfzsLzMqb1LTi_hIoQ": {
       "nicheIds": [
@@ -6260,7 +6260,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-06",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCX76bGX2XbQKDOXBAEfxIww": {
       "nicheIds": [
@@ -6268,7 +6268,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-29",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCNafCPe0Pu4w9Uc8NuYKDHg": {
       "nicheIds": [
@@ -6276,7 +6276,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-23",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UC69uYUqvx-vw4luuX7aHNLQ": {
       "nicheIds": [
@@ -6284,7 +6284,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-11",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCN-cnJRiOM6wxrmTMcwHiwg": {
       "nicheIds": [
@@ -6292,7 +6292,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-29",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCAheGSbN_5TSRutoHcrtTWw": {
       "nicheIds": [
@@ -6300,7 +6300,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-29",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCLkhprp8QbzlT1z3X_4M77g": {
       "nicheIds": [
@@ -6308,7 +6308,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-11",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCNOBsAG8CdmQYJVEPOjpzRQ": {
       "nicheIds": [
@@ -6316,7 +6316,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-29",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCZhUolzN9vMdkjWrnT9DQ2A": {
       "nicheIds": [
@@ -6324,7 +6324,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-29",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCFcBAGR0drI3F15EhMFjuTg": {
       "nicheIds": [
@@ -6332,7 +6332,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-23",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCktcJBt54Wj2fbQ4BqgFoMw": {
       "nicheIds": [
@@ -6340,7 +6340,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-29",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCAVom224BJV4-Z39VcTF-yw": {
       "nicheIds": [
@@ -6348,7 +6348,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-29",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UC5hH7gNBtNdwl4_273XiWdA": {
       "nicheIds": [
@@ -6356,7 +6356,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-29",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCq6VFHwMzcMXbuKyG7SQYIg": {
       "nicheIds": [
@@ -6364,7 +6364,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-11",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCrwSMlDM6FGLwHOtZ5JZpVA": {
       "nicheIds": [
@@ -6372,7 +6372,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-29",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UC1EALOoYjviTgAakJ-phJFg": {
       "nicheIds": [
@@ -6380,7 +6380,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-29",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCqT35ZZxjuE5II_Y4vM_lRQ": {
       "nicheIds": [
@@ -6389,7 +6389,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-29",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCUn-ElcFOfZbtY0LUHXKrpA": {
       "nicheIds": [
@@ -6397,7 +6397,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-17",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCz67TNWBqU38S8VRvjDO2wg": {
       "nicheIds": [
@@ -6406,7 +6406,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-29",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCrHlQv9LW-UrUSO8AO6OBuQ": {
       "nicheIds": [
@@ -6414,7 +6414,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-17",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCW3Ms3ZxVaZUniP-HifWCDg": {
       "nicheIds": [
@@ -6422,7 +6422,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-17",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UC930x8sX7xPXzfQ8ZHrKfug": {
       "nicheIds": [
@@ -6430,7 +6430,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-23",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCZDmrAO-bnBxU4_LiH40CjA": {
       "nicheIds": [
@@ -6439,7 +6439,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-29",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UC0XWC2_UZMkXPGn4bj0R2Uw": {
       "nicheIds": [
@@ -6448,7 +6448,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-29",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCtR2ZYNAwcaOUzOVS-N99CA": {
       "nicheIds": [
@@ -6456,7 +6456,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-29",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UC1VCyX6zY5aET_J5PFn7aAg": {
       "nicheIds": [
@@ -6464,7 +6464,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-29",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCEv6oVrZSytRPbI5LDHqaGQ": {
       "nicheIds": [
@@ -6472,7 +6472,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-23",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCpHpLD-URpThtttHTxefZ4A": {
       "nicheIds": [
@@ -6480,7 +6480,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-29",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCskasT2_HNPqNXwM_AkTFWg": {
       "nicheIds": [
@@ -6489,7 +6489,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-29",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCzpDhhKF1f4aHQPEsjKLCNw": {
       "nicheIds": [
@@ -6497,7 +6497,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-23",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCnxGkOGNMqQEUMvroOWps6Q": {
       "nicheIds": [
@@ -6505,7 +6505,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-17",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCHa1_v_jRPdJFdU9tmOwxDA": {
       "nicheIds": [
@@ -6513,7 +6513,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-29",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCjLJJWdsSrizYV6NBWqj1Ow": {
       "nicheIds": [
@@ -6521,7 +6521,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-06",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCyYdwGP0ZbS_VmXg4M9il3Q": {
       "nicheIds": [
@@ -6529,7 +6529,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-29",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCS2njnh2l4FSlrhg4bvRiAw": {
       "nicheIds": [
@@ -6538,7 +6538,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-29",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCEwDPw1OmHm3LAHSwGnY50A": {
       "nicheIds": [
@@ -6546,7 +6546,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-29",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCzaFgkT66FGyu67T6UiSW-A": {
       "nicheIds": [
@@ -6555,7 +6555,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-29",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCmgkA5kdQ2ShzgUvXdaIetw": {
       "nicheIds": [
@@ -6563,7 +6563,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-29",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCCe6naZ5Gen2aWmS2-4V00w": {
       "nicheIds": [
@@ -6571,7 +6571,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-23",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCTtdWJOah2sBTtFm3mI1U3A": {
       "nicheIds": [
@@ -6579,7 +6579,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-29",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCH79AUjm7pjCVHKjNU3ENFg": {
       "nicheIds": [
@@ -6587,7 +6587,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-06",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCy-Qi2-ezc7XjWdNFGjulTg": {
       "nicheIds": [
@@ -6595,7 +6595,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-11",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCs_ineLBnNTGjrArNzjSLZg": {
       "nicheIds": [
@@ -6606,8 +6606,8 @@
         "aviation"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-29",
-      "lastFetched": "2026-11-24"
+      "lastSeen": "2026-11-30",
+      "lastFetched": "2026-11-30"
     },
     "UCAVnrbGpr3H7N9KFmlbzNEA": {
       "nicheIds": [
@@ -6615,7 +6615,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-17",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCdi-rTleLSNBYEVOWuAic5w": {
       "nicheIds": [
@@ -6623,7 +6623,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-29",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCA8yIs6VfjVXxrM24HmTb9Q": {
       "nicheIds": [
@@ -6631,7 +6631,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-23",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCRXsu9ORjM6F-LjBRDXF2lw": {
       "nicheIds": [
@@ -6639,7 +6639,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-29",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCgS5GuNja77q602vAtBMqPw": {
       "nicheIds": [
@@ -6647,7 +6647,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-29",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCi6MrBX8nJzIvtar7G_uXcA": {
       "nicheIds": [
@@ -6655,7 +6655,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-06",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCAhS1bZQL4zMERuPfQxgeaA": {
       "nicheIds": [
@@ -6663,7 +6663,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-29",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UClEZj9AXfOeJF-KZH5Lj2IQ": {
       "nicheIds": [
@@ -6671,7 +6671,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-17",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UC0quLfqtExnTlNow-a25BKA": {
       "nicheIds": [
@@ -6680,7 +6680,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-29",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCsL9ETTJ8ItM8237hM0n53Q": {
       "nicheIds": [
@@ -6688,7 +6688,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-29",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UC3E_eF5GHqA05nPPm1riHYg": {
       "nicheIds": [
@@ -6696,7 +6696,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-29",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCywCTTyUWYsLo2-87I6XgkQ": {
       "nicheIds": [
@@ -6704,7 +6704,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-29",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCn069aZr7gzOsvKSKBSp_cw": {
       "nicheIds": [
@@ -6712,7 +6712,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-06",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCYwOOHF1BZ_hqPVnLnrT_fw": {
       "nicheIds": [
@@ -6720,7 +6720,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-29",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCqW-PuTMM73Ff6qR8k-8HGg": {
       "nicheIds": [
@@ -6728,7 +6728,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-29",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UC1zS19QVDPRB0sBn7AduOQA": {
       "nicheIds": [
@@ -6736,7 +6736,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-11",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCsu801QFYH6tanxBQjsOuVQ": {
       "nicheIds": [
@@ -6744,7 +6744,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-17",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCz5OoUA1qrJz4ubzJxtlt5A": {
       "nicheIds": [
@@ -6752,7 +6752,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-29",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UC8-Zn9fSzfnGcJc83OKAgeA": {
       "nicheIds": [
@@ -6760,7 +6760,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-29",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCRTENHDw8HWyVwNfqDj5qfg": {
       "nicheIds": [
@@ -6768,7 +6768,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-29",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCyBeuNBOBjbCN0zdERiBBxQ": {
       "nicheIds": [
@@ -6776,7 +6776,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-14",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCDsJphAxtcoBIRMM49jWYBg": {
       "nicheIds": [
@@ -6784,7 +6784,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-23",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UC4VFx48hmdi4jPxqSjh3azA": {
       "nicheIds": [
@@ -6792,7 +6792,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-29",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCZqJKUTmgB-cffFSzL3ENJA": {
       "nicheIds": [
@@ -6800,7 +6800,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-29",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UC2dHqsWe7wYE9ycqlJWY0Xg": {
       "nicheIds": [
@@ -6809,7 +6809,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-29",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCmOcmgFxZwq76J_sk6brt6Q": {
       "nicheIds": [
@@ -6817,7 +6817,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-23",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UC2XSkyalaYDtTDV6gOwxiqA": {
       "nicheIds": [
@@ -6825,7 +6825,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-23",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCJVS44eJnNHb5t-XPQ0ovuQ": {
       "nicheIds": [
@@ -6833,7 +6833,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-11",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UC29NO0UgUjeyBTYiiv-XRGA": {
       "nicheIds": [
@@ -6841,7 +6841,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-11",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UC50As5yQ5AiAoYmhgfG9cgg": {
       "nicheIds": [
@@ -6849,7 +6849,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-29",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCghBxyoNQY1cPXYWtu-E5Mw": {
       "nicheIds": [
@@ -6857,7 +6857,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-29",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UC5ZAU-hc5NOeuXUcb4gyqcQ": {
       "nicheIds": [
@@ -6865,7 +6865,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-27",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCftwRNsjfRo08xYE31tkiyw": {
       "nicheIds": [
@@ -6873,7 +6873,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-26",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCIf5aMEWmO0kxFGxNVr4BfA": {
       "nicheIds": [
@@ -6881,7 +6881,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-23",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCqPTrT0EWmWbbCHqE3U46EQ": {
       "nicheIds": [
@@ -6889,7 +6889,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-11",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCo3IkF6cfjl8gvRAhyMe-xg": {
       "nicheIds": [
@@ -6897,7 +6897,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-06",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UC5CMNWLupGXtuVGD00qEWPg": {
       "nicheIds": [
@@ -6905,7 +6905,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-06",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCSMOpE221C-MWBAvyC7Gp7A": {
       "nicheIds": [
@@ -6913,7 +6913,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-29",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCc0nOJerxC8JHf7sg3CK3Vg": {
       "nicheIds": [
@@ -6921,7 +6921,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-23",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCEG27UU057D7B70KQ6kHCbQ": {
       "nicheIds": [
@@ -6929,7 +6929,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-29",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCgEjuDUeETwP1-Gr0G87NLQ": {
       "nicheIds": [
@@ -6937,7 +6937,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-14",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UC2sabBFKKPFcz8tg0lZwzvg": {
       "nicheIds": [
@@ -6945,7 +6945,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-14",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCGkMFIwihQiiH9zKrQunP6Q": {
       "nicheIds": [
@@ -6953,7 +6953,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-23",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCMb3ks-H0T9WsgMYp-OqQAQ": {
       "nicheIds": [
@@ -6961,7 +6961,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-23",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCArgD7e3Ym9l14-9bMWvVuQ": {
       "nicheIds": [
@@ -6969,7 +6969,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-29",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCAJxSLU074zUp7_EQfk9J6Q": {
       "nicheIds": [
@@ -6977,7 +6977,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-23",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCdqfGqbWbKthWNsl9AkwJGg": {
       "nicheIds": [
@@ -6985,7 +6985,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-23",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UC34Oe6Een39nFCPuckmVH3w": {
       "nicheIds": [
@@ -6993,7 +6993,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-23",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCqq3PZwp8Ob8_jN0esCunIw": {
       "nicheIds": [
@@ -7001,7 +7001,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-06",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCltZqs4BCwo8_23MY5EXe3Q": {
       "nicheIds": [
@@ -7009,7 +7009,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-06",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCJywTOwzNzRCbFFV8cvgQqw": {
       "nicheIds": [
@@ -7017,7 +7017,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-14",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCVxJEHnkpAzQsu1e87chHKA": {
       "nicheIds": [
@@ -7025,7 +7025,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-23",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCQ-x0LiT2ErTsZ3iXwGiHNg": {
       "nicheIds": [
@@ -7033,7 +7033,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-06",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UC9JU9GLA8PEB28Toy1L3_6w": {
       "nicheIds": [
@@ -7041,7 +7041,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-23",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UC4aSTj33CO7CBbbpLm2BfOQ": {
       "nicheIds": [
@@ -7049,7 +7049,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-23",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCBlp_KZPnYqVEDpi7trHspw": {
       "nicheIds": [
@@ -7057,7 +7057,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-06",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCebzx64O3BPtnWwOy2IN8fg": {
       "nicheIds": [
@@ -7065,7 +7065,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-26",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCXw0sTBUjUSBl7JU7wve55g": {
       "nicheIds": [
@@ -7073,7 +7073,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-06",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCY4OWSAWq4m_1EES6fmJoyA": {
       "nicheIds": [
@@ -7081,7 +7081,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-06",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCothOrt9lgvhTMwJ8sTlx5w": {
       "nicheIds": [
@@ -7098,7 +7098,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-28",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UC2o_eenYJVIf3zDvhmchbHg": {
       "nicheIds": [
@@ -7106,7 +7106,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-23",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCOzW3pVEL6h87EE15ZQ2HLg": {
       "nicheIds": [
@@ -7114,7 +7114,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-23",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCvyhFIvRjESBZ-DEyGrzsYg": {
       "nicheIds": [
@@ -7122,7 +7122,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-29",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCC6UES9vr8huCS8LpUoOdpw": {
       "nicheIds": [
@@ -7130,7 +7130,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-29",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCNkv_YO6OE2AqXoAFFOFx4w": {
       "nicheIds": [
@@ -7138,7 +7138,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-26",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCafv_XnlyoN6NzNeU1FI98g": {
       "nicheIds": [
@@ -7146,7 +7146,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-11",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UC1OQ3JjZU7vkzBmHw2dLF5A": {
       "nicheIds": [
@@ -7154,7 +7154,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-17",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCk6PkKOc9jmpVrLHWAbluGA": {
       "nicheIds": [
@@ -7162,7 +7162,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-29",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCKUGzcVmFsp0BBdR8HATWow": {
       "nicheIds": [
@@ -7170,7 +7170,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-17",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UC7be5mZnDE6haEqeG9nxGsw": {
       "nicheIds": [
@@ -7178,7 +7178,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-29",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCbl_j3FS4g8xX1NzyJco76Q": {
       "nicheIds": [
@@ -7186,7 +7186,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-29",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCNF7OH7XgmhnbWzyXr-c8QQ": {
       "nicheIds": [
@@ -7194,7 +7194,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-29",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UC3dVOOKcLdJenar4M_1Pl5g": {
       "nicheIds": [
@@ -7202,7 +7202,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-23",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCskyGEnt5kzkfo_oKUPum0w": {
       "nicheIds": [
@@ -7210,7 +7210,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-29",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCj3LC5BAmFn0Lma32Su_RrQ": {
       "nicheIds": [
@@ -7218,7 +7218,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-23",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCvu6mY_e0tspFoew19z3CXA": {
       "nicheIds": [
@@ -7226,7 +7226,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-29",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCFzmPkwuA7z58JmTLIUmfVw": {
       "nicheIds": [
@@ -7234,7 +7234,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-29",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCCMe6xftPeWY5ZMO08M66PA": {
       "nicheIds": [
@@ -7242,7 +7242,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-17",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCHAclrIgNEFzUFaZS7-i_vA": {
       "nicheIds": [
@@ -7250,7 +7250,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-11",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCLOoFHjAfOkIJ6z1iyPjfdw": {
       "nicheIds": [
@@ -7258,7 +7258,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-26",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UC_tJHstGmcTOFetctjygmHQ": {
       "nicheIds": [
@@ -7266,7 +7266,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-29",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCGE-L0dJpos3ut0N96H75Jw": {
       "nicheIds": [
@@ -7274,7 +7274,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-06",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCAWQ5b-CTGZ05IXbeIbBqyA": {
       "nicheIds": [
@@ -7282,7 +7282,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-29",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCYV87IbK2TcLa3cdQMgadCA": {
       "nicheIds": [
@@ -7290,7 +7290,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-17",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCARgkVbW_mj04_b5MUFkLNg": {
       "nicheIds": [
@@ -7298,7 +7298,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-29",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCTo5eS7vsk-stGqAO6_0bHg": {
       "nicheIds": [
@@ -7306,7 +7306,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-29",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCq86T3SRhbwIKJOHRtUL5sw": {
       "nicheIds": [
@@ -7314,7 +7314,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-29",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UC5AVzu8UVTZaVq1l2uTEUkQ": {
       "nicheIds": [
@@ -7322,7 +7322,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-17",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UC2lmMMWWCs1skneN5aoCIeQ": {
       "nicheIds": [
@@ -7330,7 +7330,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-23",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UC6qHQlj5afIuW2f6guB0Vqw": {
       "nicheIds": [
@@ -7338,7 +7338,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-29",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCpZQRFkfHjMKAJYQUyER0BA": {
       "nicheIds": [
@@ -7346,7 +7346,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-29",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCRLB4tEnFLSm1oV3yhdNplw": {
       "nicheIds": [
@@ -7354,7 +7354,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-11",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCP0TiAupASUnczG5fRe52Bg": {
       "nicheIds": [
@@ -7362,7 +7362,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-29",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UCV5KgNhOM87RJB7Fbv8C2CQ": {
       "nicheIds": [
@@ -7370,7 +7370,7 @@
       ],
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-29",
-      "lastFetched": "2026-11-24"
+      "lastFetched": "2026-11-30"
     },
     "UC-K6BVRXsumea0bt9s3oeFw": {
       "nicheIds": [
@@ -7435,7 +7435,7 @@
         "top-10-facts"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-23",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-24"
     },
     "UCc5JfIC9q1YmOpQNKEzYQNg": {
@@ -7531,7 +7531,7 @@
         "unsolved-mysteries"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-23",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-24"
     },
     "UCtsZcaKGOczvizEVbuKRAAw": {
@@ -7631,7 +7631,7 @@
         "dinosaurs-prehistory"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-24"
     },
     "UC9D7QzaNDP11e4jI4ygU5Xg": {
@@ -7640,7 +7640,7 @@
         "motivation"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-24"
     },
     "UCwQjQ4WrqXQcVUe2HNpd9Mg": {
@@ -7698,7 +7698,7 @@
         "aviation"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-24",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-24"
     },
     "UCuFFtHWoLl5fauMMD5Ww2jA": {
@@ -7707,7 +7707,7 @@
         "aviation"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-24"
     },
     "UCqgJ5kAAFspmgUB6zW27rNQ": {
@@ -7732,7 +7732,7 @@
         "nature-wildlife"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-25"
     },
     "UCPz0Wvwv3jkxsVX1lr5uYBg": {
@@ -7810,7 +7810,7 @@
         "aviation"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-25"
     },
     "UC_jFZ3UhmN8PDSvZP6B_plw": {
@@ -7819,7 +7819,7 @@
         "aviation"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-25"
     },
     "UCb0MyY46T9ZYOzDHkYnIoXg": {
@@ -8031,7 +8031,7 @@
         "aviation"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-24",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-25"
     },
     "UCINfZYHqHwjb3mz6t5fRiVA": {
@@ -8157,7 +8157,7 @@
         "health-wellness"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-25"
     },
     "UCW3UPQBW90c4VSOzDVqcOWA": {
@@ -8288,7 +8288,7 @@
         "health-wellness"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-24",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-25"
     },
     "UC829k-GFRbRPrhePnRSq30A": {
@@ -8337,7 +8337,7 @@
         "psychology"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-25"
     },
     "UCgUjOffAUdXDUSc2iyV3M5w": {
@@ -8881,7 +8881,7 @@
         "nature-wildlife"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-23",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-25"
     },
     "UCxFQofXJq9WxWWqlsTiQ-Aw": {
@@ -8905,7 +8905,7 @@
         "nature-wildlife"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-23",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-25"
     },
     "UCjlH04S3XFHquNh6emA7MgA": {
@@ -8913,7 +8913,7 @@
         "nature-wildlife"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-23",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-25"
     },
     "UCdEipOt83E-lRf5ORTfDJiA": {
@@ -8921,7 +8921,7 @@
         "nature-wildlife"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-23",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-25"
     },
     "UC1-3GxlaUfG2COmPOK3HHgQ": {
@@ -8937,7 +8937,7 @@
         "nature-wildlife"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-23",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-25"
     },
     "UCUXu6D1mFcbwYSYG0yD7V5w": {
@@ -8961,7 +8961,7 @@
         "nature-wildlife"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-23",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-25"
     },
     "UC4aWW13XewnB_izQ-mTAO2w": {
@@ -9003,7 +9003,7 @@
         "ai-animated-stories"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-25"
     },
     "UCJIHOWrfHy5r5piOl550H3g": {
@@ -9091,7 +9091,7 @@
         "nature-wildlife"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-23",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-25"
     },
     "UCI8JzkrwBSJgj0L084SVInQ": {
@@ -9108,7 +9108,7 @@
         "dinosaurs-prehistory"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-24",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-25"
     },
     "UC0Hg3GI7eLaPDyaUvnAtlNw": {
@@ -9149,7 +9149,7 @@
         "animal-facts"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-23",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-25"
     },
     "UCv6gjKb3SxhwxHDohBrh3Vw": {
@@ -9157,7 +9157,7 @@
         "animal-facts"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-23",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-25"
     },
     "UCZSqDgO7KQycvUB0zukousQ": {
@@ -9173,7 +9173,7 @@
         "animal-facts"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-23",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-25"
     },
     "UChHz5L1izi3beWQ8E50Wvug": {
@@ -9205,7 +9205,7 @@
         "animal-facts"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-23",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-25"
     },
     "UCZaigVNHBVAPLGfncK0gd0Q": {
@@ -9221,7 +9221,7 @@
         "animal-facts"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-23",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-25"
     },
     "UCA7NHP6iYLDGmFsnrNcD74Q": {
@@ -9230,7 +9230,7 @@
         "top-10-facts"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-24",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-25"
     },
     "UCyWKv8OilfgURJBaD9Bfzqw": {
@@ -9238,7 +9238,7 @@
         "animal-facts"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-23",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-25"
     },
     "UCiOijPIGHhvRoYpNYngFZ2w": {
@@ -9246,7 +9246,7 @@
         "animal-facts"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-23",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-25"
     },
     "UCnQu95iotdBvI6S6oywF4Nw": {
@@ -9254,7 +9254,7 @@
         "animal-facts"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-23",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-25"
     },
     "UC2mB4QAw78cRCpGjbm3aSvw": {
@@ -9270,7 +9270,7 @@
         "animal-facts"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-23",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-25"
     },
     "UC1kQHKdz40IIiV1ZFL7vPTg": {
@@ -9278,7 +9278,7 @@
         "animal-facts"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-25"
     },
     "UCkOhyFunM8NpDkNlghy3Y9g": {
@@ -9286,7 +9286,7 @@
         "animal-facts"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-25"
     },
     "UC50vBAtklUoJF1Wx5q0pmuw": {
@@ -9326,7 +9326,7 @@
         "animal-facts"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-23",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-25"
     },
     "UCodCRlnplH-hrGK7D-Emu9A": {
@@ -9334,7 +9334,7 @@
         "animal-facts"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-23",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-25"
     },
     "UCV0ER8uWycIMEBXgKiZJdRQ": {
@@ -9350,7 +9350,7 @@
         "animal-facts"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-25"
     },
     "UCy3g25JXw7_PFSj8tv2TwVg": {
@@ -9358,7 +9358,7 @@
         "animal-facts"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-23",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-25"
     },
     "UCBusXcy2hNAP_cIP0fCOf_w": {
@@ -9366,7 +9366,7 @@
         "animal-facts"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-24",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-25"
     },
     "UC8pYMw0ZWf_sqMyg00RNPrQ": {
@@ -9390,7 +9390,7 @@
         "animal-facts"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-25"
     },
     "UCXVCgDuD_QCkI7gTKU7-tpg": {
@@ -9398,7 +9398,7 @@
         "animal-facts"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-25"
     },
     "UCTT4f6NKu22n21pifbBJI4g": {
@@ -9422,7 +9422,7 @@
         "animal-facts"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-25"
     },
     "UCM6j6lkcJZmHXhMKRuodDFA": {
@@ -9431,7 +9431,7 @@
         "top-10-facts"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-25"
     },
     "UCUpD8IBAXygi8RaYdCz7MgA": {
@@ -9448,7 +9448,7 @@
         "dinosaurs-prehistory"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-24",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-25"
     },
     "UCVOKP-_OYHTnKFDSP89NfAQ": {
@@ -9456,7 +9456,7 @@
         "dinosaurs-prehistory"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-25"
     },
     "UC2sxxXRBL5SgY0fI58BrOCA": {
@@ -9464,7 +9464,7 @@
         "dinosaurs-prehistory"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-24",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-25"
     },
     "UCBYChBOoVXAenGDYvl5-dAw": {
@@ -9472,7 +9472,7 @@
         "dinosaurs-prehistory"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-24",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-25"
     },
     "UCUe6ZpY6TJ0no8jI4l2iLxw": {
@@ -9488,7 +9488,7 @@
         "dinosaurs-prehistory"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-25"
     },
     "UChNtvv2paZxsW1SEbKgM1fg": {
@@ -9496,7 +9496,7 @@
         "dinosaurs-prehistory"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-24",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-25"
     },
     "UCn_D_mE3w2ePyxkXiMenKNg": {
@@ -9504,7 +9504,7 @@
         "dinosaurs-prehistory"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-24",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-25"
     },
     "UC7Uwhw5jqT4N8CEIk7R6u2A": {
@@ -9512,7 +9512,7 @@
         "dinosaurs-prehistory"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-24",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-25"
     },
     "UCtPwpYEsGcnmN8ZTy5qMosA": {
@@ -9520,7 +9520,7 @@
         "dinosaurs-prehistory"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-24",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-25"
     },
     "UCxc9V3B75Ps8JGx_27G4Dyg": {
@@ -9528,7 +9528,7 @@
         "dinosaurs-prehistory"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-24",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-25"
     },
     "UCsUsEIiK5dAqscSAYJvDq8A": {
@@ -9536,7 +9536,7 @@
         "dinosaurs-prehistory"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-24",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-25"
     },
     "UCzNWVDZQ55bjq8uILZ7_wyQ": {
@@ -9544,7 +9544,7 @@
         "dinosaurs-prehistory"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-24",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-25"
     },
     "UCQkywsW4dX4LDH8SMyiVmUA": {
@@ -9552,7 +9552,7 @@
         "dinosaurs-prehistory"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-24",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-25"
     },
     "UCyXD1jAZBdZ4u0K-GLYC77Q": {
@@ -9560,7 +9560,7 @@
         "dinosaurs-prehistory"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-24",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-25"
     },
     "UCK-0srt5hdY5m6Zos_NlJZg": {
@@ -9568,7 +9568,7 @@
         "dinosaurs-prehistory"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-26",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-25"
     },
     "UCxW4jeu8RFLA-wb6RLgbrDA": {
@@ -9576,7 +9576,7 @@
         "dinosaurs-prehistory"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-24",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-25"
     },
     "UCKqVLMxUfwVO68IKjzKEolQ": {
@@ -9632,7 +9632,7 @@
         "dinosaurs-prehistory"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-24",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-25"
     },
     "UC7gBcKzHKc0oOR5-XiWdlFQ": {
@@ -9648,7 +9648,7 @@
         "dinosaurs-prehistory"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-24",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-25"
     },
     "UCTgr8itwPLMtOe8LHD26GfQ": {
@@ -9656,7 +9656,7 @@
         "dinosaurs-prehistory"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-11",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-25"
     },
     "UCyFCa9DhSU9bcImlvmxPMiQ": {
@@ -9664,7 +9664,7 @@
         "dinosaurs-prehistory"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-24",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-25"
     },
     "UCelkSnSbxvIfjjD01uPHHbg": {
@@ -9672,7 +9672,7 @@
         "dinosaurs-prehistory"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-24",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-25"
     },
     "UCMDus_HN11fXlXVnW3vk18A": {
@@ -9704,7 +9704,7 @@
         "dinosaurs-prehistory"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-17",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-25"
     },
     "UCpsliAfkBB-JzhPtdJVN2Wg": {
@@ -9736,7 +9736,7 @@
         "engineering"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-24",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-25"
     },
     "UCbo-KbSjJDG6JWQ_MTZ_rNA": {
@@ -9744,7 +9744,7 @@
         "engineering"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-25"
     },
     "UCbsfyGlrjrKQC0gbzK0-EiA": {
@@ -9768,7 +9768,7 @@
         "engineering"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-24",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-25"
     },
     "UCNssyoLJiA2oB5xM7XjxmJA": {
@@ -9801,7 +9801,7 @@
         "car-explainers"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-24",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-25"
     },
     "UC_VQr0hj17aL4OTpNyGIIEQ": {
@@ -9810,7 +9810,7 @@
         "car-explainers"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-25"
     },
     "UCUQpfP7JzzQIWV1cGlLOmYQ": {
@@ -9818,7 +9818,7 @@
         "engineering"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-24",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-25"
     },
     "UCnQIavPfkZZxDbhoq3Y81Sw": {
@@ -9826,7 +9826,7 @@
         "engineering"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-24",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-25"
     },
     "UC5I7hpEP94EEZqqqKlyPtNw": {
@@ -9842,7 +9842,7 @@
         "engineering"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-24",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-25"
     },
     "UCbEQ9a87cSY5fTt4Tb_C0Yw": {
@@ -9858,7 +9858,7 @@
         "engineering"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-25"
     },
     "UCVUJAUhQ_ip0wOAoNU4Uzwg": {
@@ -9866,7 +9866,7 @@
         "engineering"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-24",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-25"
     },
     "UCnu9rfrpG6jhHQHG3wuSNsw": {
@@ -9874,7 +9874,7 @@
         "engineering"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-24",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-25"
     },
     "UCQFHtNrll32QJv8mrUvoXrg": {
@@ -9890,7 +9890,7 @@
         "engineering"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-24",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-25"
     },
     "UCQJ2nNLKRKJksb9rqxuxhuQ": {
@@ -9898,7 +9898,7 @@
         "engineering"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-24",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-25"
     },
     "UCLTapKm2lAptg65whTUfurw": {
@@ -9914,7 +9914,7 @@
         "engineering"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-24",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-25"
     },
     "UCEzN4UxmwR-CZB5535qJN6w": {
@@ -9930,7 +9930,7 @@
         "engineering"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-24",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-25"
     },
     "UCBow7eX-sKsOMUHnUDRiAwg": {
@@ -9938,7 +9938,7 @@
         "engineering"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-24",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-25"
     },
     "UCS5WLIUJwF4Coer9PRIa08w": {
@@ -9978,7 +9978,7 @@
         "engineering"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-24",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-25"
     },
     "UC9S-oRObNGN5T9Sy8O4AAJw": {
@@ -9986,7 +9986,7 @@
         "engineering"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-24",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-25"
     },
     "UCLpaUQMmYc-iN4VsaJFZItw": {
@@ -10018,7 +10018,7 @@
         "engineering"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-24",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-25"
     },
     "UCAoCGiKX4g6zMeptKuiowiQ": {
@@ -10034,7 +10034,7 @@
         "aviation"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-25"
     },
     "UCdZhRs4wM7SgVXoP9WSW2yA": {
@@ -10042,7 +10042,7 @@
         "aviation"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-25"
     },
     "UCx8Thl4BbkOwslTGXzPJx0A": {
@@ -10058,7 +10058,7 @@
         "aviation"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-24",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-25"
     },
     "UCuCkxoKLYO_EQ2GeFtbM_bw": {
@@ -10093,7 +10093,7 @@
         "prediction-markets-explained"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-25"
     },
     "UCmpTUknG47adVe5QSeufRBQ": {
@@ -10109,7 +10109,7 @@
         "aviation"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-24",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-25"
     },
     "UCF7eHVqNWmW3rb_BkbXES3w": {
@@ -10125,7 +10125,7 @@
         "aviation"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-24",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-25"
     },
     "UCLNw-LBxCPSD4AN-wo5Seow": {
@@ -10133,7 +10133,7 @@
         "aviation"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-24",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-25"
     },
     "UCmRkNOKARwOwd6HvIr8cCXQ": {
@@ -10149,7 +10149,7 @@
         "aviation"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-24",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-25"
     },
     "UCY1dq_8GKrossTa84rMj6_Q": {
@@ -10173,7 +10173,7 @@
         "aviation"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-24",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-25"
     },
     "UCxuIrW55q2-Hl7Vm0gq3PTw": {
@@ -10237,7 +10237,7 @@
         "motivation"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-24",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-25"
     },
     "UC4rZpoEdeFLF4x9walsyoSw": {
@@ -10269,7 +10269,7 @@
         "motivation"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-24",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-25"
     },
     "UCj4J6lFLDsRC8lf1_gQXKzQ": {
@@ -10277,7 +10277,7 @@
         "motivation"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-24",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-25"
     },
     "UCerQu-UiZsbuL8s9eHEv9Tg": {
@@ -10301,7 +10301,7 @@
         "motivation"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-26",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-25"
     },
     "UCQLMw-gkcaHKO4Ui2uw0qyA": {
@@ -10317,7 +10317,7 @@
         "motivation"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-24",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-25"
     },
     "UCV368DpDM1X0RxIlh3TliUg": {
@@ -10325,7 +10325,7 @@
         "motivation"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-24",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-25"
     },
     "UCOeIJKncVmnnTIbNdXt7drg": {
@@ -10341,7 +10341,7 @@
         "motivation"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-24",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-25"
     },
     "UCFYE2GR8F1YlKLQ3F7bvY9Q": {
@@ -10365,7 +10365,7 @@
         "motivation"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-24",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-25"
     },
     "UCByNXIrqeIF0b3DzgcYcOGQ": {
@@ -10373,7 +10373,7 @@
         "motivation"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-24",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-25"
     },
     "UC675cTptSUkBdJiMj1uhxyw": {
@@ -10397,7 +10397,7 @@
         "motivation"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-24",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-25"
     },
     "UCJb2lDHp4jirobwNxFd6KIA": {
@@ -10405,7 +10405,7 @@
         "motivation"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-24",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-25"
     },
     "UCPbJ4MuvRT4O11ACE2saAfA": {
@@ -10421,7 +10421,7 @@
         "motivation"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-24",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-25"
     },
     "UCJAEGcNpSWxxHXQ81FZfR_A": {
@@ -10429,7 +10429,7 @@
         "motivation"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-24",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-25"
     },
     "UCMAwhnVN4cTUqKz0uOI_q3A": {
@@ -10461,7 +10461,7 @@
         "motivation"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-24",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-25"
     },
     "UCzJ9FU-nvEaI-RTkTyeGP_w": {
@@ -10477,7 +10477,7 @@
         "motivation"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-24",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-25"
     },
     "UCFN1j3jsV5jfT31-xpEvxMQ": {
@@ -10501,7 +10501,7 @@
         "motivation"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-26",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-25"
     },
     "UCBJycsmduvYEL83R_U4JriQ": {
@@ -10607,7 +10607,7 @@
         "health-wellness"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-24",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-26"
     },
     "UC1s8esGgSMe2Fbxe6Bnpm6w": {
@@ -10747,7 +10747,7 @@
         "tax-strategy"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-26"
     },
     "UCiXInk_wQ61Oka9FtBcnznA": {
@@ -10780,7 +10780,7 @@
         "sleep-ambient"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-24",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-26"
     },
     "UCyt791dU5Isr1Elk3MoXcAg": {
@@ -10805,7 +10805,7 @@
         "lofi-study-music"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-26"
     },
     "UCiQtpUoYGmuXvM4p2XrRUhA": {
@@ -10814,7 +10814,7 @@
         "lofi-study-music"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-26"
     },
     "UChyLnTm-KQdK3QLm7sDz4wg": {
@@ -10847,7 +10847,7 @@
         "lofi-study-music"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-26"
     },
     "UCwVklRuwjUbZeRE29Rj315Q": {
@@ -10897,7 +10897,7 @@
         "sleep-ambient"
       ],
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-26"
     },
     "UCUmx8G7xgnE02TWK0UrQ59A": {
@@ -11083,7 +11083,7 @@
         "lofi-study-music"
       ],
       "firstSeen": "2026-11-07",
-      "lastSeen": "2026-11-24",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-26"
     },
     "UCrMDfhgCT7jMwo97FUc5Hyw": {
@@ -11099,7 +11099,7 @@
         "lofi-study-music"
       ],
       "firstSeen": "2026-11-07",
-      "lastSeen": "2026-11-24",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-26"
     },
     "UC1C8xlp7SuUtak6r2_6i0Tw": {
@@ -11131,7 +11131,7 @@
         "lofi-study-music"
       ],
       "firstSeen": "2026-11-07",
-      "lastSeen": "2026-11-24",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-26"
     },
     "UCpUxkNCUPzCcCsXhZSa4HUQ": {
@@ -11139,7 +11139,7 @@
         "lofi-study-music"
       ],
       "firstSeen": "2026-11-07",
-      "lastSeen": "2026-11-24",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-26"
     },
     "UCxO2NCRXir2Jv8bHe3qtd-g": {
@@ -11147,7 +11147,7 @@
         "lofi-study-music"
       ],
       "firstSeen": "2026-11-07",
-      "lastSeen": "2026-11-24",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-26"
     },
     "UCQ64trY6PAWY95SfTizoMCA": {
@@ -11155,7 +11155,7 @@
         "lofi-study-music"
       ],
       "firstSeen": "2026-11-07",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-26"
     },
     "UCErUIBWQpia3pIvKCMAJxXA": {
@@ -11179,7 +11179,7 @@
         "lofi-study-music"
       ],
       "firstSeen": "2026-11-07",
-      "lastSeen": "2026-11-24",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-26"
     },
     "UCrQ2TI6tDG_gJEf4FkzthpA": {
@@ -11195,7 +11195,7 @@
         "lofi-study-music"
       ],
       "firstSeen": "2026-11-07",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-26"
     },
     "UCuMVIJ8OBAOMf8xFAiIgFEQ": {
@@ -11275,7 +11275,7 @@
         "lofi-study-music"
       ],
       "firstSeen": "2026-11-07",
-      "lastSeen": "2026-11-24",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-26"
     },
     "UCHbFPnE1Iavgmw5VgM76ipQ": {
@@ -11315,7 +11315,7 @@
         "lofi-study-music"
       ],
       "firstSeen": "2026-11-07",
-      "lastSeen": "2026-11-24",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-26"
     },
     "UCr5dHW_2OIhSOGop4itJspg": {
@@ -11347,7 +11347,7 @@
         "top-10-facts"
       ],
       "firstSeen": "2026-11-07",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-26"
     },
     "UCYn6CZe5UGIyPe9WJb0pTrg": {
@@ -11356,7 +11356,7 @@
         "gaming-lore"
       ],
       "firstSeen": "2026-11-07",
-      "lastSeen": "2026-11-24",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-26"
     },
     "UCptwuAv0XQHo1OQUSaO6NHw": {
@@ -11372,7 +11372,7 @@
         "top-10-facts"
       ],
       "firstSeen": "2026-11-07",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-26"
     },
     "UCqamhhAH7ySpbiYUKr12WtA": {
@@ -11380,7 +11380,7 @@
         "top-10-facts"
       ],
       "firstSeen": "2026-11-07",
-      "lastSeen": "2026-11-24",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-26"
     },
     "UCekyMtsUuTBxInGbeSX3EUg": {
@@ -11421,7 +11421,7 @@
         "travel-guides"
       ],
       "firstSeen": "2026-11-07",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-26"
     },
     "UCKpITigGQBmDmwIYDIOyxBA": {
@@ -11429,7 +11429,7 @@
         "top-10-facts"
       ],
       "firstSeen": "2026-11-07",
-      "lastSeen": "2026-11-24",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-26"
     },
     "UCAIyQZK0lr4ZZXHsaqan2LQ": {
@@ -11437,7 +11437,7 @@
         "top-10-facts"
       ],
       "firstSeen": "2026-11-07",
-      "lastSeen": "2026-11-24",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-26"
     },
     "UCII0HsHMG7yT0MNrKhjeF5g": {
@@ -11445,7 +11445,7 @@
         "top-10-facts"
       ],
       "firstSeen": "2026-11-07",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-26"
     },
     "UCQ4LPV_DNQt_5aUsCcGaNzg": {
@@ -11453,7 +11453,7 @@
         "top-10-facts"
       ],
       "firstSeen": "2026-11-07",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-26"
     },
     "UC9V9AD1ddlcMAU3tTC6d9TQ": {
@@ -11493,7 +11493,7 @@
         "top-10-facts"
       ],
       "firstSeen": "2026-11-07",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-26"
     },
     "UCPGDvVGtdbkJgnWmSXLXI1A": {
@@ -11509,7 +11509,7 @@
         "top-10-facts"
       ],
       "firstSeen": "2026-11-07",
-      "lastSeen": "2026-11-24",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-26"
     },
     "UCZrdg8r_6PJeXA2klI-gMVQ": {
@@ -11517,7 +11517,7 @@
         "top-10-facts"
       ],
       "firstSeen": "2026-11-07",
-      "lastSeen": "2026-11-24",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-26"
     },
     "UCEOz69jmkiQIYitdp_NRszQ": {
@@ -11525,7 +11525,7 @@
         "top-10-facts"
       ],
       "firstSeen": "2026-11-07",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-26"
     },
     "UCUsacw5QMPBE2D6fpgZS9XQ": {
@@ -11581,7 +11581,7 @@
         "gaming-lore"
       ],
       "firstSeen": "2026-11-07",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-26"
     },
     "UCF3gRq4LbNVVR8QfFUyyTCg": {
@@ -11589,7 +11589,7 @@
         "gaming-lore"
       ],
       "firstSeen": "2026-11-07",
-      "lastSeen": "2026-11-24",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-26"
     },
     "UCP1iRaFlS5EYjJBryFV9JPw": {
@@ -11597,7 +11597,7 @@
         "gaming-lore"
       ],
       "firstSeen": "2026-11-07",
-      "lastSeen": "2026-11-26",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-26"
     },
     "UCMlqYSFcNTrxDQO_T9GCsjg": {
@@ -11605,7 +11605,7 @@
         "gaming-lore"
       ],
       "firstSeen": "2026-11-07",
-      "lastSeen": "2026-11-24",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-26"
     },
     "UCmzm_W-YOeLL42Aos5j3CEw": {
@@ -11613,7 +11613,7 @@
         "gaming-lore"
       ],
       "firstSeen": "2026-11-07",
-      "lastSeen": "2026-11-26",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-26"
     },
     "UC34Qdd5Z5KN30A8aJ2eIMPA": {
@@ -11645,7 +11645,7 @@
         "gaming-lore"
       ],
       "firstSeen": "2026-11-07",
-      "lastSeen": "2026-11-24",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-26"
     },
     "UCUxzwCjOUhswNDsLA5ux0IQ": {
@@ -11653,7 +11653,7 @@
         "gaming-lore"
       ],
       "firstSeen": "2026-11-07",
-      "lastSeen": "2026-11-24",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-26"
     },
     "UCxAV_IrcapJEHCyufrH0LuQ": {
@@ -11661,7 +11661,7 @@
         "gaming-lore"
       ],
       "firstSeen": "2026-11-07",
-      "lastSeen": "2026-11-24",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-26"
     },
     "UCVojQmJVSfJzQqTe9HStoCg": {
@@ -11669,7 +11669,7 @@
         "gaming-lore"
       ],
       "firstSeen": "2026-11-07",
-      "lastSeen": "2026-11-24",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-26"
     },
     "UCUznMD2lFth3arCFru0IQjg": {
@@ -11677,7 +11677,7 @@
         "gaming-lore"
       ],
       "firstSeen": "2026-11-07",
-      "lastSeen": "2026-11-24",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-26"
     },
     "UCLnv2HjaJE-5UgGMFVtQMnA": {
@@ -11685,7 +11685,7 @@
         "gaming-lore"
       ],
       "firstSeen": "2026-11-07",
-      "lastSeen": "2026-11-24",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-26"
     },
     "UC0OqCt6_RCzyHr1-uS7Xu2Q": {
@@ -11693,7 +11693,7 @@
         "gaming-lore"
       ],
       "firstSeen": "2026-11-07",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-26"
     },
     "UCMW69rckdtyHUqaOyBO_4zg": {
@@ -11701,7 +11701,7 @@
         "gaming-lore"
       ],
       "firstSeen": "2026-11-07",
-      "lastSeen": "2026-11-24",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-26"
     },
     "UCKy1dAqELo0zrOtPkf0eTMw": {
@@ -11709,7 +11709,7 @@
         "gaming-lore"
       ],
       "firstSeen": "2026-11-07",
-      "lastSeen": "2026-11-24",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-26"
     },
     "UCBJg1qrxSBTTeAAYDS2Iaig": {
@@ -11717,7 +11717,7 @@
         "gaming-lore"
       ],
       "firstSeen": "2026-11-07",
-      "lastSeen": "2026-11-24",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-26"
     },
     "UCL3pkNHttUx96b5NEPp--oA": {
@@ -11725,7 +11725,7 @@
         "gaming-lore"
       ],
       "firstSeen": "2026-11-07",
-      "lastSeen": "2026-11-26",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-26"
     },
     "UCKqWjaLbrslG7OETpF4xxBg": {
@@ -11733,7 +11733,7 @@
         "gaming-lore"
       ],
       "firstSeen": "2026-11-07",
-      "lastSeen": "2026-11-24",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-26"
     },
     "UC5l1QDbGGuwFul4laiDg43A": {
@@ -11741,7 +11741,7 @@
         "gaming-lore"
       ],
       "firstSeen": "2026-11-07",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-26"
     },
     "UCZ8_0p-JOca6NPTWIqs7WNA": {
@@ -11749,7 +11749,7 @@
         "gaming-lore"
       ],
       "firstSeen": "2026-11-07",
-      "lastSeen": "2026-11-24",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-26"
     },
     "UCY78gJmuEDeP64bAr--zM0g": {
@@ -11757,7 +11757,7 @@
         "gaming-lore"
       ],
       "firstSeen": "2026-11-07",
-      "lastSeen": "2026-11-24",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-26"
     },
     "UCNQWDLdLrDTCv9U3wzl7WxQ": {
@@ -11765,7 +11765,7 @@
         "gaming-lore"
       ],
       "firstSeen": "2026-11-07",
-      "lastSeen": "2026-11-24",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-26"
     },
     "UC_wb8IVtmXwil8bN3IdVtZw": {
@@ -11773,7 +11773,7 @@
         "gaming-lore"
       ],
       "firstSeen": "2026-11-07",
-      "lastSeen": "2026-11-24",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-26"
     },
     "UCLPnaQ5oFWy0ZVrbGsJsJ3g": {
@@ -11789,7 +11789,7 @@
         "gaming-lore"
       ],
       "firstSeen": "2026-11-07",
-      "lastSeen": "2026-11-24",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-26"
     },
     "UC2VoxR8oTP0DqbHjy9X9P5w": {
@@ -11805,7 +11805,7 @@
         "gaming-lore"
       ],
       "firstSeen": "2026-11-07",
-      "lastSeen": "2026-11-24",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-26"
     },
     "UCMAHOUOsBv229-U3PXPMVxQ": {
@@ -11813,7 +11813,7 @@
         "gaming-lore"
       ],
       "firstSeen": "2026-11-07",
-      "lastSeen": "2026-11-24",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-26"
     },
     "UCHXob_NrEQsSzkj0MLEH12Q": {
@@ -11837,7 +11837,7 @@
         "personal-finance"
       ],
       "firstSeen": "2026-11-07",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-26"
     },
     "UCwVEhEzsjLym_u1he4XWFkg": {
@@ -11880,7 +11880,7 @@
         "tax-strategy"
       ],
       "firstSeen": "2026-11-07",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-26"
     },
     "UCUKpLWyiksDzWN-e52uDAjg": {
@@ -11945,7 +11945,7 @@
         "real-estate-investing"
       ],
       "firstSeen": "2026-11-07",
-      "lastSeen": "2026-11-23",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-26"
     },
     "UCciIaK7U68fNKcavaGn8Ztg": {
@@ -11953,7 +11953,7 @@
         "real-estate-investing"
       ],
       "firstSeen": "2026-11-07",
-      "lastSeen": "2026-11-26",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-26"
     },
     "UC2xW2GeJZxpv5O4HpWAiJyw": {
@@ -12017,7 +12017,7 @@
         "side-hustles"
       ],
       "firstSeen": "2026-11-07",
-      "lastSeen": "2026-11-26",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-27"
     },
     "UCvMk0PPxACccNtkk1dBxHow": {
@@ -12025,7 +12025,7 @@
         "side-hustles"
       ],
       "firstSeen": "2026-11-07",
-      "lastSeen": "2026-11-26",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-27"
     },
     "UCi8X415EG98kkFkc67Geg3Q": {
@@ -12089,7 +12089,7 @@
         "economics-explained"
       ],
       "firstSeen": "2026-11-07",
-      "lastSeen": "2026-11-26",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-27"
     },
     "UCRA3ghUww8Ba-n4SP-k5CFw": {
@@ -12178,7 +12178,7 @@
         "ai-news"
       ],
       "firstSeen": "2026-11-07",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-27"
     },
     "UCNye-wNBqNL5ZzHSJj3l8Bg": {
@@ -12186,7 +12186,7 @@
         "ai-news"
       ],
       "firstSeen": "2026-11-07",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-27"
     },
     "UCZ2OxSKxLmrC-PHoiJxcJew": {
@@ -12218,7 +12218,7 @@
         "ai-news"
       ],
       "firstSeen": "2026-11-07",
-      "lastSeen": "2026-11-24",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-27"
     },
     "UC2a35q7eyzkfoIusBzdH4Hw": {
@@ -12282,7 +12282,7 @@
         "faceless-channel-growth"
       ],
       "firstSeen": "2026-11-07",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-27"
     },
     "UCtNZB723snKCO-5CfCVYY1Q": {
@@ -12418,7 +12418,7 @@
         "mythology-folklore"
       ],
       "firstSeen": "2026-11-07",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-27"
     },
     "UCLg3F-G8H9XQps1wqCcfviA": {
@@ -13063,7 +13063,7 @@
         "robotics-humanoids"
       ],
       "firstSeen": "2026-11-08",
-      "lastSeen": "2026-11-16",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-28"
     },
     "UCYlq-KmwPjc1DtsGmthFqSQ": {
@@ -13159,7 +13159,7 @@
         "robotics-humanoids"
       ],
       "firstSeen": "2026-11-08",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-28"
     },
     "UChs-BsSX71a_leuqUk7vtDg": {
@@ -13279,7 +13279,7 @@
         "archival-restoration"
       ],
       "firstSeen": "2026-11-08",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-28"
     },
     "UCBRvln4cIiK244uCU_Aaqpw": {
@@ -13399,7 +13399,7 @@
         "archival-restoration"
       ],
       "firstSeen": "2026-11-08",
-      "lastSeen": "2026-11-20",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-28"
     },
     "UChVE0ZrY6hCpuawNWgJCxlg": {
@@ -13439,7 +13439,7 @@
         "archival-restoration"
       ],
       "firstSeen": "2026-11-08",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-28"
     },
     "UC3B0S9acoYCMiFKpMCn_ROQ": {
@@ -13447,7 +13447,7 @@
         "archival-restoration"
       ],
       "firstSeen": "2026-11-08",
-      "lastSeen": "2026-11-26",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-28"
     },
     "UCmOd1DQgA07NixfuWsSIpqw": {
@@ -13463,7 +13463,7 @@
         "archival-restoration"
       ],
       "firstSeen": "2026-11-08",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-28"
     },
     "UCI0I5_E-6hQpLBZuciSZl5A": {
@@ -13471,7 +13471,7 @@
         "archival-restoration"
       ],
       "firstSeen": "2026-11-08",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-28"
     },
     "UCXuw8LF4TM-oAw63jtAzPLg": {
@@ -13495,7 +13495,7 @@
         "archival-restoration"
       ],
       "firstSeen": "2026-11-08",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-28"
     },
     "UCmDp2B0NsYn6wleGQdALngg": {
@@ -13503,7 +13503,7 @@
         "archival-restoration"
       ],
       "firstSeen": "2026-11-08",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-28"
     },
     "UCoSUUoNcLINjTftv4vfnbNQ": {
@@ -13511,7 +13511,7 @@
         "archival-restoration"
       ],
       "firstSeen": "2026-11-08",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-28"
     },
     "UCMmxGaenjWP90mInDhLHlFw": {
@@ -13527,7 +13527,7 @@
         "archival-restoration"
       ],
       "firstSeen": "2026-11-08",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-28"
     },
     "UCwE2_QZ4wncL_6YfrSypcgA": {
@@ -13535,7 +13535,7 @@
         "archival-restoration"
       ],
       "firstSeen": "2026-11-08",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-28"
     },
     "UCZSQxe8YnBzn2I4Z17UhujQ": {
@@ -13567,7 +13567,7 @@
         "top-10-facts"
       ],
       "firstSeen": "2026-11-08",
-      "lastSeen": "2026-11-22",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-28"
     },
     "UCPUOLVD1BdnOIRQ8yE9Gr9Q": {
@@ -13575,7 +13575,7 @@
         "top-10-facts"
       ],
       "firstSeen": "2026-11-08",
-      "lastSeen": "2026-11-26",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-28"
     },
     "UC_vjlqCyr0uyTYidHtAGnDA": {
@@ -13583,7 +13583,7 @@
         "top-10-facts"
       ],
       "firstSeen": "2026-11-08",
-      "lastSeen": "2026-11-22",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-28"
     },
     "UCU2g_CchIccqKcJTrobdKpA": {
@@ -13599,7 +13599,7 @@
         "gaming-lore"
       ],
       "firstSeen": "2026-11-08",
-      "lastSeen": "2026-11-23",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-28"
     },
     "UCkdKwZd1rLTWFrmF2RrQ8OQ": {
@@ -13615,7 +13615,7 @@
         "gaming-lore"
       ],
       "firstSeen": "2026-11-08",
-      "lastSeen": "2026-11-22",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-28"
     },
     "UC8_Pk7-QuLHpzZ9wopGQ4ig": {
@@ -13720,7 +13720,7 @@
         "ev-green-tech"
       ],
       "firstSeen": "2026-11-09",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-28"
     },
     "UCO2WJZKQoDW4Te6NHx4KfTg": {
@@ -13800,7 +13800,7 @@
         "ev-green-tech"
       ],
       "firstSeen": "2026-11-09",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-28"
     },
     "UCjjX7g9T83GQwp-OwUvoL4Q": {
@@ -13896,7 +13896,7 @@
         "ev-green-tech"
       ],
       "firstSeen": "2026-11-09",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-28"
     },
     "UCl18g6vdg0a2YoWG6gvem1A": {
@@ -13976,7 +13976,7 @@
         "travel-guides"
       ],
       "firstSeen": "2026-11-09",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-28"
     },
     "UCNAWcw5iB_llk6fflbKYkiA": {
@@ -14136,7 +14136,7 @@
         "hands-only-cooking"
       ],
       "firstSeen": "2026-11-09",
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-28"
     },
     "UC1HQmWwBiN0mGuObuQr-Ivw": {
@@ -14264,7 +14264,7 @@
         "travel-guides"
       ],
       "firstSeen": "2026-11-09",
-      "lastSeen": "2026-11-19",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-28"
     },
     "UCwRE5iepgo0yzLE7tQdf0ZA": {
@@ -14280,7 +14280,7 @@
         "travel-guides"
       ],
       "firstSeen": "2026-11-09",
-      "lastSeen": "2026-11-19",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-28"
     },
     "UCfr1T87DTwDHqG6w8TgpsjQ": {
@@ -14304,7 +14304,7 @@
         "travel-guides"
       ],
       "firstSeen": "2026-11-09",
-      "lastSeen": "2026-11-19",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-28"
     },
     "UCTvW6g8bywn9SjNSL5Mca5Q": {
@@ -14320,7 +14320,7 @@
         "travel-guides"
       ],
       "firstSeen": "2026-11-09",
-      "lastSeen": "2026-11-19",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-28"
     },
     "UCkJE4rcE3sjXHYrLw9cXzGg": {
@@ -14328,7 +14328,7 @@
         "travel-guides"
       ],
       "firstSeen": "2026-11-09",
-      "lastSeen": "2026-11-19",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-28"
     },
     "UCGjo_X41vuzWJ_9x2C8dCdg": {
@@ -14352,7 +14352,7 @@
         "travel-guides"
       ],
       "firstSeen": "2026-11-09",
-      "lastSeen": "2026-11-19",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-28"
     },
     "UCDUo9e2A3ILJKYv7iejBB5g": {
@@ -14376,7 +14376,7 @@
         "travel-guides"
       ],
       "firstSeen": "2026-11-09",
-      "lastSeen": "2026-11-19",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-28"
     },
     "UCKBBPCzWVkznWb_U4SZEdtA": {
@@ -14392,7 +14392,7 @@
         "travel-guides"
       ],
       "firstSeen": "2026-11-09",
-      "lastSeen": "2026-11-19",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-28"
     },
     "UCifcxwR5UPd8_qR6ZT1h4tg": {
@@ -14400,7 +14400,7 @@
         "travel-guides"
       ],
       "firstSeen": "2026-11-09",
-      "lastSeen": "2026-11-19",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-28"
     },
     "UCIzjkbElIUn0hol5kKOT8ZQ": {
@@ -14416,7 +14416,7 @@
         "travel-guides"
       ],
       "firstSeen": "2026-11-09",
-      "lastSeen": "2026-11-19",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-28"
     },
     "UCOsFQG-l9YNc_cTZutoer-g": {
@@ -14424,7 +14424,7 @@
         "travel-guides"
       ],
       "firstSeen": "2026-11-09",
-      "lastSeen": "2026-11-19",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-28"
     },
     "UCqJqcx1tzehx_F5PDlpLB-A": {
@@ -14432,7 +14432,7 @@
         "travel-guides"
       ],
       "firstSeen": "2026-11-09",
-      "lastSeen": "2026-11-19",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-28"
     },
     "UCfWfQYI730WdNs_6cRhax_A": {
@@ -14440,7 +14440,7 @@
         "travel-guides"
       ],
       "firstSeen": "2026-11-09",
-      "lastSeen": "2026-11-19",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-28"
     },
     "UCtPRydxdRl-BCgfhX7FrKRA": {
@@ -14577,7 +14577,7 @@
         "space-astronomy"
       ],
       "firstSeen": "2026-11-09",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-28"
     },
     "UCcyq283he07B7_KUX07mmtA": {
@@ -15550,7 +15550,7 @@
       ],
       "firstSeen": "2026-11-11",
       "lastSeen": "2026-11-11",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UCWTRabX412JnRlKnFuB9HXg": {
       "nicheIds": [
@@ -15558,7 +15558,7 @@
       ],
       "firstSeen": "2026-11-11",
       "lastSeen": "2026-11-11",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UCElqz4X1s4LC--19FPg2dGw": {
       "nicheIds": [
@@ -15566,7 +15566,7 @@
       ],
       "firstSeen": "2026-11-11",
       "lastSeen": "2026-11-21",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UCWcEMJCg-jVl9BHdIwWK7uQ": {
       "nicheIds": [
@@ -15574,7 +15574,7 @@
       ],
       "firstSeen": "2026-11-11",
       "lastSeen": "2026-11-11",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UCSxvY6vQyueze8m3COwBtpw": {
       "nicheIds": [
@@ -15582,7 +15582,7 @@
       ],
       "firstSeen": "2026-11-11",
       "lastSeen": "2026-11-11",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UCyqkH1jexlDjsXooItM5l3w": {
       "nicheIds": [
@@ -15590,7 +15590,7 @@
       ],
       "firstSeen": "2026-11-11",
       "lastSeen": "2026-11-21",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UCaXkNP9NW34gQ767Gb5mMnQ": {
       "nicheIds": [
@@ -15598,7 +15598,7 @@
       ],
       "firstSeen": "2026-11-11",
       "lastSeen": "2026-11-11",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UC_sDNIN7naLndMLeIIOIZ2g": {
       "nicheIds": [
@@ -15606,7 +15606,7 @@
       ],
       "firstSeen": "2026-11-11",
       "lastSeen": "2026-11-21",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UCaO6f3g3QVONuJIChhQUK_w": {
       "nicheIds": [
@@ -15614,7 +15614,7 @@
       ],
       "firstSeen": "2026-11-11",
       "lastSeen": "2026-11-11",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UC_0RV67sXponYOnTyW1_dFg": {
       "nicheIds": [
@@ -15622,7 +15622,7 @@
       ],
       "firstSeen": "2026-11-11",
       "lastSeen": "2026-11-11",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UCBTGnePdnidUPlvWU6qDchQ": {
       "nicheIds": [
@@ -15630,7 +15630,7 @@
       ],
       "firstSeen": "2026-11-11",
       "lastSeen": "2026-11-21",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UC0n16GQCppcBOfaTaepM2kQ": {
       "nicheIds": [
@@ -15638,7 +15638,7 @@
       ],
       "firstSeen": "2026-11-11",
       "lastSeen": "2026-11-11",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UCvmT0t386Pru5YrSHvIzGIQ": {
       "nicheIds": [
@@ -15646,7 +15646,7 @@
       ],
       "firstSeen": "2026-11-11",
       "lastSeen": "2026-11-21",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UC48DMw2QddzdaAwwvIm-Grg": {
       "nicheIds": [
@@ -15654,7 +15654,7 @@
       ],
       "firstSeen": "2026-11-11",
       "lastSeen": "2026-11-21",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UCgRur6ilJWhpSP4aPq9y_TA": {
       "nicheIds": [
@@ -15662,7 +15662,7 @@
       ],
       "firstSeen": "2026-11-11",
       "lastSeen": "2026-11-21",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UCWHrp51lXJXoLl78lc7Lz2w": {
       "nicheIds": [
@@ -15670,7 +15670,7 @@
       ],
       "firstSeen": "2026-11-11",
       "lastSeen": "2026-11-21",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UChJmMp_NQOLp1hc-iSQB4qQ": {
       "nicheIds": [
@@ -15678,7 +15678,7 @@
       ],
       "firstSeen": "2026-11-11",
       "lastSeen": "2026-11-11",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UCQHah27kKnBdxfzt6x2b-eA": {
       "nicheIds": [
@@ -15686,7 +15686,7 @@
       ],
       "firstSeen": "2026-11-11",
       "lastSeen": "2026-11-21",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UC73yLMK_YgTHcrjCFbjMyaw": {
       "nicheIds": [
@@ -15694,7 +15694,7 @@
       ],
       "firstSeen": "2026-11-11",
       "lastSeen": "2026-11-11",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UCAQ721Mbut3mlVNm9tTQ0iw": {
       "nicheIds": [
@@ -15702,7 +15702,7 @@
       ],
       "firstSeen": "2026-11-11",
       "lastSeen": "2026-11-21",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UCDXAykwfYd5H0_ytED8aNDg": {
       "nicheIds": [
@@ -15710,7 +15710,7 @@
       ],
       "firstSeen": "2026-11-11",
       "lastSeen": "2026-11-27",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UCUzhKXXA4vF87u4eOZLILaQ": {
       "nicheIds": [
@@ -15718,7 +15718,7 @@
       ],
       "firstSeen": "2026-11-11",
       "lastSeen": "2026-11-24",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UC-f6jkWBr5TOPFys5QoFTQg": {
       "nicheIds": [
@@ -15726,7 +15726,7 @@
       ],
       "firstSeen": "2026-11-11",
       "lastSeen": "2026-11-27",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UCN0EKA_RiEzMBe1nBIgWnhA": {
       "nicheIds": [
@@ -15734,7 +15734,7 @@
       ],
       "firstSeen": "2026-11-11",
       "lastSeen": "2026-11-27",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UCbcI2r4u2hyBjyNe9YcoDfA": {
       "nicheIds": [
@@ -15742,7 +15742,7 @@
       ],
       "firstSeen": "2026-11-11",
       "lastSeen": "2026-11-24",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UCoN9DRUMKKJ3dv60xk0lNBg": {
       "nicheIds": [
@@ -15750,7 +15750,7 @@
       ],
       "firstSeen": "2026-11-11",
       "lastSeen": "2026-11-17",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UCYv-siSKd3Gn9IsliO95gIw": {
       "nicheIds": [
@@ -15758,7 +15758,7 @@
       ],
       "firstSeen": "2026-11-11",
       "lastSeen": "2026-11-24",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UCcusM54gl69y37QNGgeqjjQ": {
       "nicheIds": [
@@ -15766,7 +15766,7 @@
       ],
       "firstSeen": "2026-11-11",
       "lastSeen": "2026-11-17",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UCaqtVKBFyHmu5ZC2kmax-Jw": {
       "nicheIds": [
@@ -15774,7 +15774,7 @@
       ],
       "firstSeen": "2026-11-11",
       "lastSeen": "2026-11-24",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UC5AdJJQsFaeNVnG-dggm3LA": {
       "nicheIds": [
@@ -15782,7 +15782,7 @@
       ],
       "firstSeen": "2026-11-11",
       "lastSeen": "2026-11-11",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UCxylcGrA3hG2G3v81qUD3vw": {
       "nicheIds": [
@@ -15790,7 +15790,7 @@
       ],
       "firstSeen": "2026-11-11",
       "lastSeen": "2026-11-11",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UCeC18KuP8STLRWF1eKYe93A": {
       "nicheIds": [
@@ -15798,7 +15798,7 @@
       ],
       "firstSeen": "2026-11-11",
       "lastSeen": "2026-11-11",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UCuazn_INjHrWJtgPWeKYa5w": {
       "nicheIds": [
@@ -15806,7 +15806,7 @@
       ],
       "firstSeen": "2026-11-11",
       "lastSeen": "2026-11-11",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UCiLswqUee9PO8O5uCDXDF_A": {
       "nicheIds": [
@@ -15814,7 +15814,7 @@
       ],
       "firstSeen": "2026-11-11",
       "lastSeen": "2026-11-11",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UCjI9k0LT79NZ_iPq_ilj1mg": {
       "nicheIds": [
@@ -15822,7 +15822,7 @@
       ],
       "firstSeen": "2026-11-11",
       "lastSeen": "2026-11-17",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UC0SC45TixWP3_7YAt7VdJlA": {
       "nicheIds": [
@@ -15830,7 +15830,7 @@
       ],
       "firstSeen": "2026-11-11",
       "lastSeen": "2026-11-11",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UC4mgcHhTwc6-pZFmfLmNEfA": {
       "nicheIds": [
@@ -15838,7 +15838,7 @@
       ],
       "firstSeen": "2026-11-11",
       "lastSeen": "2026-11-17",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UCmRFtRdl-BXC-q6FnNznRAQ": {
       "nicheIds": [
@@ -15846,7 +15846,7 @@
       ],
       "firstSeen": "2026-11-11",
       "lastSeen": "2026-11-17",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UClS1xmsEsE4HfAv2DuurPUQ": {
       "nicheIds": [
@@ -15854,7 +15854,7 @@
       ],
       "firstSeen": "2026-11-11",
       "lastSeen": "2026-11-24",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UCLJxuyMxjSI95h8aHenwcvg": {
       "nicheIds": [
@@ -15862,7 +15862,7 @@
       ],
       "firstSeen": "2026-11-11",
       "lastSeen": "2026-11-11",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UCPHxpUChO0pu6n-ccCCWnPQ": {
       "nicheIds": [
@@ -15870,7 +15870,7 @@
       ],
       "firstSeen": "2026-11-11",
       "lastSeen": "2026-11-11",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UC9MH-LS_PXfcBkk1INFhtQQ": {
       "nicheIds": [
@@ -15878,7 +15878,7 @@
       ],
       "firstSeen": "2026-11-11",
       "lastSeen": "2026-11-24",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UChx87yj5Mfr60IknW129HgA": {
       "nicheIds": [
@@ -15886,7 +15886,7 @@
       ],
       "firstSeen": "2026-11-11",
       "lastSeen": "2026-11-24",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UC_AhULMqXsNXKFkUnCp3IPg": {
       "nicheIds": [
@@ -15894,7 +15894,7 @@
       ],
       "firstSeen": "2026-11-11",
       "lastSeen": "2026-11-24",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UCRe2PY5WaGZgHHeM0xvZOdg": {
       "nicheIds": [
@@ -15902,7 +15902,7 @@
       ],
       "firstSeen": "2026-11-11",
       "lastSeen": "2026-11-11",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UC-AWyHsg2h6oyPKZy30qFxQ": {
       "nicheIds": [
@@ -15910,7 +15910,7 @@
       ],
       "firstSeen": "2026-11-11",
       "lastSeen": "2026-11-11",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UCZONWgBIpf6272R8Dxx19FQ": {
       "nicheIds": [
@@ -15918,7 +15918,7 @@
       ],
       "firstSeen": "2026-11-11",
       "lastSeen": "2026-11-11",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UCw2fYM5p-wWmQ-vPQmsc_Og": {
       "nicheIds": [
@@ -15926,7 +15926,7 @@
       ],
       "firstSeen": "2026-11-11",
       "lastSeen": "2026-11-17",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UC3umbPLf4-eloHhAihiItxg": {
       "nicheIds": [
@@ -15934,7 +15934,7 @@
       ],
       "firstSeen": "2026-11-11",
       "lastSeen": "2026-11-11",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UC1eHX7aRyT5P1pWDdY9vVbQ": {
       "nicheIds": [
@@ -15942,7 +15942,7 @@
       ],
       "firstSeen": "2026-11-11",
       "lastSeen": "2026-11-24",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UCeQfe2Z2QnKrgxULlq7B8Pg": {
       "nicheIds": [
@@ -15950,7 +15950,7 @@
       ],
       "firstSeen": "2026-11-11",
       "lastSeen": "2026-11-11",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UCOwEw8xF8ZMlsnzrihR9Xlw": {
       "nicheIds": [
@@ -15958,7 +15958,7 @@
       ],
       "firstSeen": "2026-11-11",
       "lastSeen": "2026-11-11",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UCO5t6g6oMsagVZzKsuUiMGQ": {
       "nicheIds": [
@@ -15966,7 +15966,7 @@
       ],
       "firstSeen": "2026-11-11",
       "lastSeen": "2026-11-11",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UCiFPojKafZactQD-o-wspAw": {
       "nicheIds": [
@@ -15974,7 +15974,7 @@
       ],
       "firstSeen": "2026-11-11",
       "lastSeen": "2026-11-11",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UCaeyVVClzkpvsqgw36RvjeA": {
       "nicheIds": [
@@ -15982,7 +15982,7 @@
       ],
       "firstSeen": "2026-11-11",
       "lastSeen": "2026-11-27",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UC9AR6Q2lLHANOBKd3SxPUoA": {
       "nicheIds": [
@@ -15990,7 +15990,7 @@
       ],
       "firstSeen": "2026-11-11",
       "lastSeen": "2026-11-11",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UCwViELte0v5pG2IJ3RBSGMA": {
       "nicheIds": [
@@ -15998,7 +15998,7 @@
       ],
       "firstSeen": "2026-11-11",
       "lastSeen": "2026-11-11",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UCkYy_6xezSuAhr2nPtqaaRg": {
       "nicheIds": [
@@ -16006,7 +16006,7 @@
       ],
       "firstSeen": "2026-11-11",
       "lastSeen": "2026-11-11",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UCSiDGb0MnHFGjs4E2WKvShw": {
       "nicheIds": [
@@ -16014,7 +16014,7 @@
       ],
       "firstSeen": "2026-11-11",
       "lastSeen": "2026-11-17",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UC7MpCYgKuthAMTZxQTeYV5g": {
       "nicheIds": [
@@ -16022,7 +16022,7 @@
       ],
       "firstSeen": "2026-11-11",
       "lastSeen": "2026-11-24",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UCDAuzvdB34XG3w3nK13Dq9w": {
       "nicheIds": [
@@ -16030,7 +16030,7 @@
       ],
       "firstSeen": "2026-11-11",
       "lastSeen": "2026-11-24",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UC5NjjIQEGPSdP_qRyfK6sIQ": {
       "nicheIds": [
@@ -16038,7 +16038,7 @@
       ],
       "firstSeen": "2026-11-11",
       "lastSeen": "2026-11-24",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UCqgdGSJPEKCGwElnwnKGE6Q": {
       "nicheIds": [
@@ -16046,7 +16046,7 @@
       ],
       "firstSeen": "2026-11-11",
       "lastSeen": "2026-11-24",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UCP6HGa63sBC7-KHtkme-p-g": {
       "nicheIds": [
@@ -16054,7 +16054,7 @@
       ],
       "firstSeen": "2026-11-11",
       "lastSeen": "2026-11-24",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UCpFKsp-UHeBau-K_QBbQsgg": {
       "nicheIds": [
@@ -16062,7 +16062,7 @@
       ],
       "firstSeen": "2026-11-11",
       "lastSeen": "2026-11-11",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UCaqyyhnP81yJFPjt-OgI0og": {
       "nicheIds": [
@@ -16070,7 +16070,7 @@
       ],
       "firstSeen": "2026-11-11",
       "lastSeen": "2026-11-24",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UChu9XfMGcw0xZxaOmdNeXAA": {
       "nicheIds": [
@@ -16078,7 +16078,7 @@
       ],
       "firstSeen": "2026-11-11",
       "lastSeen": "2026-11-24",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UCFN_dQuFU6tXwVLXppqOwpA": {
       "nicheIds": [
@@ -16086,7 +16086,7 @@
       ],
       "firstSeen": "2026-11-11",
       "lastSeen": "2026-11-28",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UC45vrFpJcfQ7IlM-Kz-bIxw": {
       "nicheIds": [
@@ -16094,7 +16094,7 @@
       ],
       "firstSeen": "2026-11-11",
       "lastSeen": "2026-11-24",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UCXbboag48Qlr78zzz6SkzkQ": {
       "nicheIds": [
@@ -16102,7 +16102,7 @@
       ],
       "firstSeen": "2026-11-11",
       "lastSeen": "2026-11-17",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UCnAfm4PhHhZ8CVuCUHZN4dA": {
       "nicheIds": [
@@ -16110,15 +16110,15 @@
       ],
       "firstSeen": "2026-11-11",
       "lastSeen": "2026-11-24",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UCKwucPzHZ7zCUIf7If-Wo1g": {
       "nicheIds": [
         "drone-light-shows"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-23",
-      "lastFetched": "2026-11-23"
+      "lastSeen": "2026-11-30",
+      "lastFetched": "2026-11-30"
     },
     "UClVWHJr9NCjQMRPkn-O_2Bg": {
       "nicheIds": [
@@ -16126,7 +16126,7 @@
       ],
       "firstSeen": "2026-11-11",
       "lastSeen": "2026-11-24",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UCVcuKIqjW_YNvPgJeYZ3Ivw": {
       "nicheIds": [
@@ -16134,7 +16134,7 @@
       ],
       "firstSeen": "2026-11-11",
       "lastSeen": "2026-11-24",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UC_YZE5tJ3Llb7QAnzHgBstw": {
       "nicheIds": [
@@ -16142,7 +16142,7 @@
       ],
       "firstSeen": "2026-11-11",
       "lastSeen": "2026-11-24",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UCO74Svr5UyJ75bdbrmOB6Lw": {
       "nicheIds": [
@@ -16150,7 +16150,7 @@
       ],
       "firstSeen": "2026-11-11",
       "lastSeen": "2026-11-24",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UCmfY1G9QOaAbWbDn_U_i20A": {
       "nicheIds": [
@@ -16158,7 +16158,7 @@
       ],
       "firstSeen": "2026-11-11",
       "lastSeen": "2026-11-24",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UCNEmh_EFKWAu5Bujy6QGeXw": {
       "nicheIds": [
@@ -16166,7 +16166,7 @@
       ],
       "firstSeen": "2026-11-11",
       "lastSeen": "2026-11-24",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UCJGOuB5k9Gs3uI4W8OwKkNg": {
       "nicheIds": [
@@ -16174,7 +16174,7 @@
       ],
       "firstSeen": "2026-11-11",
       "lastSeen": "2026-11-24",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UCeMThWVKaj2_sMv31vom1jQ": {
       "nicheIds": [
@@ -16182,7 +16182,7 @@
       ],
       "firstSeen": "2026-11-11",
       "lastSeen": "2026-11-26",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UCDHVWW6zB2g0YK7El2FGD8g": {
       "nicheIds": [
@@ -16190,7 +16190,7 @@
       ],
       "firstSeen": "2026-11-11",
       "lastSeen": "2026-11-24",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UC_QchlZm8lSAlFHG2f-GTUQ": {
       "nicheIds": [
@@ -16198,7 +16198,7 @@
       ],
       "firstSeen": "2026-11-11",
       "lastSeen": "2026-11-24",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UCfFDIa-yhj80tl8WQ5e2IMQ": {
       "nicheIds": [
@@ -16206,7 +16206,7 @@
       ],
       "firstSeen": "2026-11-11",
       "lastSeen": "2026-11-24",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UCBJFMQyQBZzBC2ExbplJCzA": {
       "nicheIds": [
@@ -16214,7 +16214,7 @@
       ],
       "firstSeen": "2026-11-11",
       "lastSeen": "2026-11-24",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UCUicnSvxLZMgxpxNnIUCmhg": {
       "nicheIds": [
@@ -16222,7 +16222,7 @@
       ],
       "firstSeen": "2026-11-11",
       "lastSeen": "2026-11-24",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UC6wyBRRPT5P-kZ1RV-h3WQA": {
       "nicheIds": [
@@ -16230,7 +16230,7 @@
       ],
       "firstSeen": "2026-11-11",
       "lastSeen": "2026-11-17",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UCO0akufu9MOzyz3nvGIXAAw": {
       "nicheIds": [
@@ -16238,7 +16238,7 @@
       ],
       "firstSeen": "2026-11-11",
       "lastSeen": "2026-11-26",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UCcpk_21jGN7z90SB5BpTZVQ": {
       "nicheIds": [
@@ -16246,7 +16246,7 @@
       ],
       "firstSeen": "2026-11-11",
       "lastSeen": "2026-11-24",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UCZD1MPmkbSoABV_Ojp7Q3vQ": {
       "nicheIds": [
@@ -16254,7 +16254,7 @@
       ],
       "firstSeen": "2026-11-11",
       "lastSeen": "2026-11-24",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UCEA1Ur-BqbvnQqQG5b4rixg": {
       "nicheIds": [
@@ -16262,7 +16262,7 @@
       ],
       "firstSeen": "2026-11-11",
       "lastSeen": "2026-11-24",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UCzZIEQX2fWAmsvztJjIb7eA": {
       "nicheIds": [
@@ -16270,7 +16270,7 @@
       ],
       "firstSeen": "2026-11-11",
       "lastSeen": "2026-11-24",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UCeJY7dLUoakZwp3RV4rACcQ": {
       "nicheIds": [
@@ -16278,7 +16278,7 @@
       ],
       "firstSeen": "2026-11-11",
       "lastSeen": "2026-11-24",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UC3kbYAdC_EmMG0qNt6fMHiw": {
       "nicheIds": [
@@ -16286,7 +16286,7 @@
       ],
       "firstSeen": "2026-11-11",
       "lastSeen": "2026-11-17",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UCrAPp0OJauO1S-E4bvCvSJA": {
       "nicheIds": [
@@ -16294,7 +16294,7 @@
       ],
       "firstSeen": "2026-11-11",
       "lastSeen": "2026-11-24",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UC-ygDK0YJ4MV_M4mwb9ui6w": {
       "nicheIds": [
@@ -16302,7 +16302,7 @@
       ],
       "firstSeen": "2026-11-11",
       "lastSeen": "2026-11-24",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UC8-aqgwOGATAzRwsBtBpwKQ": {
       "nicheIds": [
@@ -16310,7 +16310,7 @@
       ],
       "firstSeen": "2026-11-11",
       "lastSeen": "2026-11-24",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UCXfmfn7XC_RK4M1GmU43whw": {
       "nicheIds": [
@@ -16318,7 +16318,7 @@
       ],
       "firstSeen": "2026-11-11",
       "lastSeen": "2026-11-11",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UCMU-_JfOElFCiLIJfy_PCeg": {
       "nicheIds": [
@@ -16326,7 +16326,7 @@
       ],
       "firstSeen": "2026-11-11",
       "lastSeen": "2026-11-22",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UCQs6Z88WlGFyMtuZeCv62Dg": {
       "nicheIds": [
@@ -16334,7 +16334,7 @@
       ],
       "firstSeen": "2026-11-11",
       "lastSeen": "2026-11-22",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UCTnl4K8C1l-lKqwjSmRVRAg": {
       "nicheIds": [
@@ -16342,7 +16342,7 @@
       ],
       "firstSeen": "2026-11-11",
       "lastSeen": "2026-11-22",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UCOI1HCk2GbrnjL9UlBe6OIQ": {
       "nicheIds": [
@@ -16350,7 +16350,7 @@
       ],
       "firstSeen": "2026-11-11",
       "lastSeen": "2026-11-22",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UC-a1cXD0LYB6IyOcg_KYveQ": {
       "nicheIds": [
@@ -16358,7 +16358,7 @@
       ],
       "firstSeen": "2026-11-11",
       "lastSeen": "2026-11-11",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UCkovaTkGFde7PLKNp4yE2KA": {
       "nicheIds": [
@@ -16366,7 +16366,7 @@
       ],
       "firstSeen": "2026-11-11",
       "lastSeen": "2026-11-11",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UCt8lRg51jOlnvDsYr_t90eQ": {
       "nicheIds": [
@@ -16374,7 +16374,7 @@
       ],
       "firstSeen": "2026-11-11",
       "lastSeen": "2026-11-11",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UCGH_pE5cXycvaLtVpvRygwQ": {
       "nicheIds": [
@@ -16382,7 +16382,7 @@
       ],
       "firstSeen": "2026-11-11",
       "lastSeen": "2026-11-11",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UCbaRhN2jz0g82I8hWfGBKwQ": {
       "nicheIds": [
@@ -16390,7 +16390,7 @@
       ],
       "firstSeen": "2026-11-11",
       "lastSeen": "2026-11-22",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UCmXjalq3nqIi-QoCnQFwYHw": {
       "nicheIds": [
@@ -16398,7 +16398,7 @@
       ],
       "firstSeen": "2026-11-11",
       "lastSeen": "2026-11-11",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UCclfz6zVWWOpsQsg3OheI3g": {
       "nicheIds": [
@@ -16406,7 +16406,7 @@
       ],
       "firstSeen": "2026-11-11",
       "lastSeen": "2026-11-19",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UCPO45G9YwEOW1JNFA9jQeJA": {
       "nicheIds": [
@@ -16414,7 +16414,7 @@
       ],
       "firstSeen": "2026-11-11",
       "lastSeen": "2026-11-27",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UCLzNKT6pN3g4UiggSlTqT9g": {
       "nicheIds": [
@@ -16422,7 +16422,7 @@
       ],
       "firstSeen": "2026-11-11",
       "lastSeen": "2026-11-18",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UC0vBXGSyV14uvJ4hECDOl0Q": {
       "nicheIds": [
@@ -16734,7 +16734,7 @@
         "smart-home-reviews"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-24"
     },
     "UCVWNj8aMx8uzzoZdsVMEwKg": {
@@ -17320,7 +17320,7 @@
         "trading-app-tutorials"
       ],
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-11-26",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-25"
     },
     "UCuhjoaggLnXRGEztM-EjywA": {
@@ -17810,7 +17810,7 @@
         "prediction-markets-explained"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-27"
     },
     "UCWeUOXUfDh_iQiwG2NQL8-g": {
@@ -17994,7 +17994,7 @@
         "lofi-study-music"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-22",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-27"
     },
     "UC4NALVCmcmL5ntpV0thoH6w": {
@@ -18034,7 +18034,7 @@
         "kids-songs-lullabies"
       ],
       "firstSeen": "2026-11-15",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-29"
     },
     "UCbCmjCuTUZos6Inko4u57UQ": {
@@ -18066,7 +18066,7 @@
         "kids-songs-lullabies"
       ],
       "firstSeen": "2026-11-15",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-29"
     },
     "UCWyoy8olm8wzS_jz5phwARA": {
@@ -18675,7 +18675,7 @@
         "fireplace-holiday-ambience"
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-29"
     },
     "UCRTR0is8roa-Toy2iy0KyzQ": {
@@ -18852,7 +18852,7 @@
       ],
       "firstSeen": "2026-11-17",
       "lastSeen": "2026-11-29",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UCe0fHWjFLX6DecThdT_CZyw": {
       "nicheIds": [
@@ -18860,7 +18860,7 @@
       ],
       "firstSeen": "2026-11-17",
       "lastSeen": "2026-11-29",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UCS6wNhS_qnzD5I7VWvjCxCQ": {
       "nicheIds": [
@@ -18868,7 +18868,7 @@
       ],
       "firstSeen": "2026-11-17",
       "lastSeen": "2026-11-29",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UCbxymCPVaqv9wfBKenGr_KA": {
       "nicheIds": [
@@ -18876,7 +18876,7 @@
       ],
       "firstSeen": "2026-11-17",
       "lastSeen": "2026-11-29",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UCAPJe14RFgzj-Vh_RUVkrew": {
       "nicheIds": [
@@ -18884,7 +18884,7 @@
       ],
       "firstSeen": "2026-11-17",
       "lastSeen": "2026-11-17",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UCyZCwyQ_NVgYf9l7tZwPy8Q": {
       "nicheIds": [
@@ -18892,7 +18892,7 @@
       ],
       "firstSeen": "2026-11-17",
       "lastSeen": "2026-11-29",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UC67R1TEwVLGILFhg0AybGkA": {
       "nicheIds": [
@@ -18900,7 +18900,7 @@
       ],
       "firstSeen": "2026-11-17",
       "lastSeen": "2026-11-29",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UCNGAHNILty9EWgW6WL4kwaQ": {
       "nicheIds": [
@@ -18908,7 +18908,7 @@
       ],
       "firstSeen": "2026-11-17",
       "lastSeen": "2026-11-17",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UCJ1zEiLa_bOY3aZ0r3jUPtw": {
       "nicheIds": [
@@ -18916,7 +18916,7 @@
       ],
       "firstSeen": "2026-11-17",
       "lastSeen": "2026-11-29",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UCs9-nYOOuDmtC_J5tH6jGYg": {
       "nicheIds": [
@@ -18924,7 +18924,7 @@
       ],
       "firstSeen": "2026-11-17",
       "lastSeen": "2026-11-17",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UCqBvJu2usyAL7coM-DT9bgg": {
       "nicheIds": [
@@ -18932,7 +18932,7 @@
       ],
       "firstSeen": "2026-11-17",
       "lastSeen": "2026-11-29",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UCeH7tqGjtGiGj8rrHNEA6gA": {
       "nicheIds": [
@@ -18940,7 +18940,7 @@
       ],
       "firstSeen": "2026-11-17",
       "lastSeen": "2026-11-17",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UCubbYIdSImWUFCb0eAB2eVQ": {
       "nicheIds": [
@@ -18948,7 +18948,7 @@
       ],
       "firstSeen": "2026-11-17",
       "lastSeen": "2026-11-29",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UCNI0qOojpkhsUtaQ4_2NUhQ": {
       "nicheIds": [
@@ -18956,7 +18956,7 @@
       ],
       "firstSeen": "2026-11-17",
       "lastSeen": "2026-11-29",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UCBQ0JNXTJeYXDJRrxGfyl1w": {
       "nicheIds": [
@@ -18964,7 +18964,7 @@
       ],
       "firstSeen": "2026-11-17",
       "lastSeen": "2026-11-22",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UCJ1zAO8AhpuEMOnLZ5IIYZQ": {
       "nicheIds": [
@@ -18972,7 +18972,7 @@
       ],
       "firstSeen": "2026-11-17",
       "lastSeen": "2026-11-29",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UCJFcnmMlm1xJooUdrh63DDw": {
       "nicheIds": [
@@ -18980,7 +18980,7 @@
       ],
       "firstSeen": "2026-11-17",
       "lastSeen": "2026-11-17",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UCTt033Cz2ShAeW_uGfFs-uQ": {
       "nicheIds": [
@@ -18988,7 +18988,7 @@
       ],
       "firstSeen": "2026-11-17",
       "lastSeen": "2026-11-17",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UCkixnD-y0MxLC7btVMWep3w": {
       "nicheIds": [
@@ -18996,7 +18996,7 @@
       ],
       "firstSeen": "2026-11-17",
       "lastSeen": "2026-11-29",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UCxHpqPOv9vXlrEnWp0ACbnw": {
       "nicheIds": [
@@ -19004,7 +19004,7 @@
       ],
       "firstSeen": "2026-11-17",
       "lastSeen": "2026-11-29",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UCCkRbhvWSDnPjZX-J-4zLiQ": {
       "nicheIds": [
@@ -19012,7 +19012,7 @@
       ],
       "firstSeen": "2026-11-17",
       "lastSeen": "2026-11-29",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UCYv0bKLRWA9ruN-9GCb2oHQ": {
       "nicheIds": [
@@ -19020,7 +19020,7 @@
       ],
       "firstSeen": "2026-11-17",
       "lastSeen": "2026-11-17",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UCtvi1WblOFbniFE9OCgN_GA": {
       "nicheIds": [
@@ -19028,7 +19028,7 @@
       ],
       "firstSeen": "2026-11-17",
       "lastSeen": "2026-11-26",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UCr_kBtDLfhcGOGKSxRH0jKw": {
       "nicheIds": [
@@ -19036,7 +19036,7 @@
       ],
       "firstSeen": "2026-11-17",
       "lastSeen": "2026-11-17",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UCNL3Kg0dENy6GL-bekGojUg": {
       "nicheIds": [
@@ -19044,7 +19044,7 @@
       ],
       "firstSeen": "2026-11-17",
       "lastSeen": "2026-11-29",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UCg8H0AAEclLCvDdT2WESGZQ": {
       "nicheIds": [
@@ -19052,7 +19052,7 @@
       ],
       "firstSeen": "2026-11-17",
       "lastSeen": "2026-11-17",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UCcWtWryYdHHiNWfZGSROl1A": {
       "nicheIds": [
@@ -19060,7 +19060,7 @@
       ],
       "firstSeen": "2026-11-17",
       "lastSeen": "2026-11-17",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UCfSREBxCbKOt5ddJ4XrhP4w": {
       "nicheIds": [
@@ -19068,7 +19068,7 @@
       ],
       "firstSeen": "2026-11-17",
       "lastSeen": "2026-11-17",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UCCVQhqgUervpSI2uXglPDMw": {
       "nicheIds": [
@@ -19076,7 +19076,7 @@
       ],
       "firstSeen": "2026-11-17",
       "lastSeen": "2026-11-17",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UCTXXt4GAMNBP1d4kfjowxFg": {
       "nicheIds": [
@@ -19084,7 +19084,7 @@
       ],
       "firstSeen": "2026-11-17",
       "lastSeen": "2026-11-17",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UCpVJI6NCLYC3pxaLUeu8Djw": {
       "nicheIds": [
@@ -19092,7 +19092,7 @@
       ],
       "firstSeen": "2026-11-17",
       "lastSeen": "2026-11-29",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UCDCIhMgg9gHmCii843myhQA": {
       "nicheIds": [
@@ -19100,7 +19100,7 @@
       ],
       "firstSeen": "2026-11-17",
       "lastSeen": "2026-11-17",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UCApL6APOvg19kJGHhcMDszw": {
       "nicheIds": [
@@ -19108,7 +19108,7 @@
       ],
       "firstSeen": "2026-11-17",
       "lastSeen": "2026-11-17",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UCigH08_8zi_DGUu8e5D_WlQ": {
       "nicheIds": [
@@ -19116,7 +19116,7 @@
       ],
       "firstSeen": "2026-11-17",
       "lastSeen": "2026-11-17",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UCuaznVV3BnhZGk-lZocen3A": {
       "nicheIds": [
@@ -19124,7 +19124,7 @@
       ],
       "firstSeen": "2026-11-17",
       "lastSeen": "2026-11-17",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UC3dAsrNAoEK5pg7IYxW4vxA": {
       "nicheIds": [
@@ -19132,7 +19132,7 @@
       ],
       "firstSeen": "2026-11-17",
       "lastSeen": "2026-11-17",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UCnhtzqWuO-Xd0cabzQRzWxg": {
       "nicheIds": [
@@ -19140,7 +19140,7 @@
       ],
       "firstSeen": "2026-11-17",
       "lastSeen": "2026-11-17",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UCOuDhJrINESVk521lnegEwA": {
       "nicheIds": [
@@ -19148,7 +19148,7 @@
       ],
       "firstSeen": "2026-11-17",
       "lastSeen": "2026-11-17",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UCAhMhC9Pl4e8Ob3aX9yPWtw": {
       "nicheIds": [
@@ -19156,7 +19156,7 @@
       ],
       "firstSeen": "2026-11-17",
       "lastSeen": "2026-11-29",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UC_A_56I05CBC2RrNWOxB0RQ": {
       "nicheIds": [
@@ -19164,7 +19164,7 @@
       ],
       "firstSeen": "2026-11-17",
       "lastSeen": "2026-11-17",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UC-Iu-wRWwWX8NjVRxDnW8JA": {
       "nicheIds": [
@@ -19172,7 +19172,7 @@
       ],
       "firstSeen": "2026-11-17",
       "lastSeen": "2026-11-17",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UCDYJ3BCFTGLylzCtKTrlkMw": {
       "nicheIds": [
@@ -19180,7 +19180,7 @@
       ],
       "firstSeen": "2026-11-17",
       "lastSeen": "2026-11-25",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UCsQT1wi6AmalTUePeO4e9vQ": {
       "nicheIds": [
@@ -19188,7 +19188,7 @@
       ],
       "firstSeen": "2026-11-17",
       "lastSeen": "2026-11-17",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UC1fe4HGjj4DOlkZXYUiY3hA": {
       "nicheIds": [
@@ -19196,7 +19196,7 @@
       ],
       "firstSeen": "2026-11-17",
       "lastSeen": "2026-11-17",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UCfayKh7K_cd027x7l-aDcyg": {
       "nicheIds": [
@@ -19204,7 +19204,7 @@
       ],
       "firstSeen": "2026-11-17",
       "lastSeen": "2026-11-29",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UCY0w_qU4qO5MgHpEkpRLocg": {
       "nicheIds": [
@@ -19212,7 +19212,7 @@
       ],
       "firstSeen": "2026-11-17",
       "lastSeen": "2026-11-29",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UCB0CZVWByHLSCJN2IZUoFsw": {
       "nicheIds": [
@@ -19220,7 +19220,7 @@
       ],
       "firstSeen": "2026-11-17",
       "lastSeen": "2026-11-17",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UCmZqTB34wHK3KdDoZAlNr0g": {
       "nicheIds": [
@@ -19228,7 +19228,7 @@
       ],
       "firstSeen": "2026-11-17",
       "lastSeen": "2026-11-29",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UCpN4xx95-4aTpCLWOPNsuYg": {
       "nicheIds": [
@@ -19236,7 +19236,7 @@
       ],
       "firstSeen": "2026-11-17",
       "lastSeen": "2026-11-22",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UC3BOxNb9PLUwdzBJ_sLcupg": {
       "nicheIds": [
@@ -19244,7 +19244,7 @@
       ],
       "firstSeen": "2026-11-17",
       "lastSeen": "2026-11-29",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UCvZpyt2fRQcLmGNUKPph3yg": {
       "nicheIds": [
@@ -19252,7 +19252,7 @@
       ],
       "firstSeen": "2026-11-17",
       "lastSeen": "2026-11-29",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UCGCPcn5RFvRM0qDrooiV6LQ": {
       "nicheIds": [
@@ -19260,7 +19260,7 @@
       ],
       "firstSeen": "2026-11-17",
       "lastSeen": "2026-11-29",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UCbsnqDgyZ28MXEbFV0EGy5Q": {
       "nicheIds": [
@@ -19268,7 +19268,7 @@
       ],
       "firstSeen": "2026-11-17",
       "lastSeen": "2026-11-29",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UCVZ7zOnFtzOIw98qXPdYjlQ": {
       "nicheIds": [
@@ -19276,7 +19276,7 @@
       ],
       "firstSeen": "2026-11-17",
       "lastSeen": "2026-11-29",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UCQlpojjB_IEX0Bh2j8W_o1g": {
       "nicheIds": [
@@ -19284,7 +19284,7 @@
       ],
       "firstSeen": "2026-11-17",
       "lastSeen": "2026-11-29",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UCoThrJiltS0QONOUPR2Tz6Q": {
       "nicheIds": [
@@ -19292,7 +19292,7 @@
       ],
       "firstSeen": "2026-11-17",
       "lastSeen": "2026-11-29",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UCY5HVW_V5QjyurdiDJfeazA": {
       "nicheIds": [
@@ -19300,7 +19300,7 @@
       ],
       "firstSeen": "2026-11-17",
       "lastSeen": "2026-11-28",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UCfk6bln_Pp8dYgDk1f5FWCQ": {
       "nicheIds": [
@@ -19308,7 +19308,7 @@
       ],
       "firstSeen": "2026-11-17",
       "lastSeen": "2026-11-17",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UC2JD2wf-i7jxZcypkCoAhCw": {
       "nicheIds": [
@@ -19316,7 +19316,7 @@
       ],
       "firstSeen": "2026-11-17",
       "lastSeen": "2026-11-29",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UCxgxe7GKRa3IcEGOaA4RJCg": {
       "nicheIds": [
@@ -19324,7 +19324,7 @@
       ],
       "firstSeen": "2026-11-17",
       "lastSeen": "2026-11-17",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UCZjQFF2XhtNhpnTkOokvSHA": {
       "nicheIds": [
@@ -19332,7 +19332,7 @@
       ],
       "firstSeen": "2026-11-17",
       "lastSeen": "2026-11-17",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UCPfmlB69Wdb8OGmihuNOXnQ": {
       "nicheIds": [
@@ -19340,7 +19340,7 @@
       ],
       "firstSeen": "2026-11-17",
       "lastSeen": "2026-11-29",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UCOsnqxSdcgHYNlcdN6jdE4Q": {
       "nicheIds": [
@@ -19348,7 +19348,7 @@
       ],
       "firstSeen": "2026-11-17",
       "lastSeen": "2026-11-17",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UCL_NvdEMm4JrpB0m5TS-C4Q": {
       "nicheIds": [
@@ -19356,7 +19356,7 @@
       ],
       "firstSeen": "2026-11-17",
       "lastSeen": "2026-11-17",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UC1YiQDHo0xvt2DFZN4nnwBQ": {
       "nicheIds": [
@@ -19364,7 +19364,7 @@
       ],
       "firstSeen": "2026-11-17",
       "lastSeen": "2026-11-29",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UCWsXTCeIA6pILjOK6UroDuQ": {
       "nicheIds": [
@@ -19372,7 +19372,7 @@
       ],
       "firstSeen": "2026-11-17",
       "lastSeen": "2026-11-29",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UCO9Q3cPY4dKabwGrZ9rJx5Q": {
       "nicheIds": [
@@ -19380,7 +19380,7 @@
       ],
       "firstSeen": "2026-11-17",
       "lastSeen": "2026-11-17",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UCGDmBjn88l4uPtumtBo-tpw": {
       "nicheIds": [
@@ -19388,7 +19388,7 @@
       ],
       "firstSeen": "2026-11-17",
       "lastSeen": "2026-11-29",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UCDh5iWPdV80oMfN_nEPQfLg": {
       "nicheIds": [
@@ -19396,7 +19396,7 @@
       ],
       "firstSeen": "2026-11-17",
       "lastSeen": "2026-11-29",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UC0hSreBrJ_yluqphh5mmGpA": {
       "nicheIds": [
@@ -19404,7 +19404,7 @@
       ],
       "firstSeen": "2026-11-17",
       "lastSeen": "2026-11-29",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UCRJtnlCzx21VnrjJaABQwbA": {
       "nicheIds": [
@@ -19412,7 +19412,7 @@
       ],
       "firstSeen": "2026-11-17",
       "lastSeen": "2026-11-29",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UC1oQegHLYE2Zt4gPofarK2Q": {
       "nicheIds": [
@@ -19420,7 +19420,7 @@
       ],
       "firstSeen": "2026-11-17",
       "lastSeen": "2026-11-17",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UCjmdix4khfF2sL5pI30XeiQ": {
       "nicheIds": [
@@ -19428,7 +19428,7 @@
       ],
       "firstSeen": "2026-11-17",
       "lastSeen": "2026-11-17",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UC58-Wi3RKoOJ0gFFwiZIDeQ": {
       "nicheIds": [
@@ -19436,7 +19436,7 @@
       ],
       "firstSeen": "2026-11-17",
       "lastSeen": "2026-11-29",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UCyWfvgcpJJxQjpT-gAbVVuQ": {
       "nicheIds": [
@@ -19444,7 +19444,7 @@
       ],
       "firstSeen": "2026-11-17",
       "lastSeen": "2026-11-29",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UCoOelhB5fFt3RGidBLMt8BQ": {
       "nicheIds": [
@@ -19452,7 +19452,7 @@
       ],
       "firstSeen": "2026-11-17",
       "lastSeen": "2026-11-25",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UCrxStpzUb40yGqo_EaI972g": {
       "nicheIds": [
@@ -19460,7 +19460,7 @@
       ],
       "firstSeen": "2026-11-17",
       "lastSeen": "2026-11-25",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UCOk9zVd4Nl2w8ZK2hkmv4SQ": {
       "nicheIds": [
@@ -19468,7 +19468,7 @@
       ],
       "firstSeen": "2026-11-17",
       "lastSeen": "2026-11-17",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UCvE-_NL9xJ4etO9k3FJMm9g": {
       "nicheIds": [
@@ -19476,14 +19476,14 @@
       ],
       "firstSeen": "2026-11-17",
       "lastSeen": "2026-11-29",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     },
     "UCjwI2bVJt4AiEpXAG9xT2lQ": {
       "nicheIds": [
         "remote-work-digital-nomad"
       ],
       "firstSeen": "2026-11-18",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-24"
     },
     "UCvjzPask9qFdxKEUyY5KcVw": {
@@ -19491,7 +19491,7 @@
         "remote-work-digital-nomad"
       ],
       "firstSeen": "2026-11-18",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-24"
     },
     "UCPM8OV1o1rbwHCSpJPLZNGw": {
@@ -20115,7 +20115,7 @@
         "dark-history"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-11-19",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-25"
     },
     "UCZ0hNUqXDl0YWh3ulUZy1jQ": {
@@ -20675,7 +20675,7 @@
         "sci-fi-stories"
       ],
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-23",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-26"
     },
     "UCpoviCDe6zl2kqIovuWivvA": {
@@ -20787,7 +20787,7 @@
         "legal-explainers"
       ],
       "firstSeen": "2026-11-21",
-      "lastSeen": "2026-11-24",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-27"
     },
     "UCKF0x9LR0G7q8HfFPhohNog": {
@@ -21275,7 +21275,7 @@
         "car-explainers"
       ],
       "firstSeen": "2026-11-21",
-      "lastSeen": "2026-11-21",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-27"
     },
     "UCaBQjv81vIXZVIPGkoyTPtA": {
@@ -21339,7 +21339,7 @@
         "sleep-ambient"
       ],
       "firstSeen": "2026-11-21",
-      "lastSeen": "2026-11-21",
+      "lastSeen": "2026-11-30",
       "lastFetched": "2026-11-27"
     },
     "UCxCQZWhC14bY2_2sBjCdczw": {
@@ -21364,117 +21364,10 @@
       ],
       "firstSeen": "2026-11-23",
       "lastSeen": "2026-11-23",
-      "lastFetched": "2026-11-23"
+      "lastFetched": "2026-11-30"
     }
   },
   "formats": {
-    "YoDONobs4AY": "short",
-    "EavluAmuVbc": "short",
-    "-mVU_-tn9xs": "short",
-    "yWEnJjcKnfo": "short",
-    "MKgXn9S3UQA": "short",
-    "mQk8gbL6DUA": "short",
-    "u084E42-dq4": "short",
-    "r5Q5XUYtMDQ": "short",
-    "mn3S7zc04ew": "short",
-    "uN13tkAvf-o": "short",
-    "ZEYNJYSp5VU": "short",
-    "4cDUMYXdxsE": "short",
-    "DM_IR477Cns": "short",
-    "Gneyhyxm0MY": "short",
-    "Nf-2V8yMqSU": "short",
-    "_h1JykQiNzI": "short",
-    "AbdSNRr7W8I": "short",
-    "baLRAWAym3s": "short",
-    "riSbu2FOpI8": "long",
-    "_4ELeWAgMwo": "short",
-    "kviQARqmaCk": "long",
-    "Mox6YaQwa38": "long",
-    "ggRakbFkzBI": "long",
-    "16Vek9WT7a0": "long",
-    "teZmSIk72ds": "long",
-    "ai1gIWacf0I": "short",
-    "v-_d2e7x4KA": "short",
-    "R6yNUnRXZ64": "short",
-    "uJdjKOBikTE": "short",
-    "jRda8Jl37oA": "short",
-    "fSTuf1qHVb8": "short",
-    "s8e88ndcljE": "short",
-    "3NiJVLsEX7k": "short",
-    "KujyaiavR2Y": "short",
-    "Pe_oXYDMO0o": "short",
-    "kUnR9dO4EnA": "short",
-    "ZB1ua8OEa2Y": "short",
-    "N_kiKqUofvQ": "short",
-    "un6oN1n_QhU": "short",
-    "BJvxmYFhr-E": "short",
-    "t2aJ7zTEupY": "short",
-    "vYCnwuPeMQU": "short",
-    "Td05FXPUgI4": "short",
-    "UODxQkmxaco": "short",
-    "aRo4CbVgcpk": "short",
-    "ukm12ZihpBM": "short",
-    "uDKb_0YVbJ4": "short",
-    "PEbHuFzv9Fs": "short",
-    "nKJppZNXHZo": "short",
-    "wHNlWkORhuE": "short",
-    "N0ePuisa9Kw": "short",
-    "TGydWtoWWN0": "short",
-    "y2XRzSRtCuc": "short",
-    "g69Ro5CEFV0": "short",
-    "tpej4q2Xy38": "short",
-    "IVYtom3PUXY": "short",
-    "Q96VghsKqQw": "short",
-    "SMkHu0fPhFk": "short",
-    "lf8c6y-1CYA": "short",
-    "tvWpyRqoPgQ": "short",
-    "BUvGR51-zCE": "short",
-    "_WxYCY8xJLs": "short",
-    "YKCLvRtW7BU": "short",
-    "XEdQpjuq7T4": "short",
-    "HEE19LJy0i0": "short",
-    "vJDAMZt43t4": "short",
-    "pp89_XlecEg": "short",
-    "EpnqY9UDCRo": "short",
-    "v8RCUSc8aJE": "short",
-    "D_4LZOcKhm8": "short",
-    "suK986JiMuo": "short",
-    "bO80ZsoHALc": "short",
-    "V8ClDDvcdSw": "short",
-    "ibWttPZ9MXM": "short",
-    "L90g0cmBYnM": "short",
-    "dep1TepRwy4": "short",
-    "Nk_30ODcx2I": "short",
-    "2QxWV8me6sY": "short",
-    "cUfwAkhQoeU": "short",
-    "6eROG2fFt-c": "short",
-    "q0ruERXfb4o": "short",
-    "yyGp3GiUjVE": "short",
-    "Fdq5SFYVaB8": "short",
-    "xg6_GlDnfxE": "short",
-    "TWq4sDDJ0Gs": "short",
-    "dwU-4CJr7DM": "short",
-    "ghAruVukYNU": "short",
-    "rRvffR85PCg": "short",
-    "QDq2Zu2SHdU": "short",
-    "O9EgdGV-wvk": "short",
-    "zTIuCiWFUeI": "short",
-    "Mh0CEw3Ju7A": "long",
-    "8LYFU8KxDVU": "short",
-    "UMfMbHwwyb0": "short",
-    "5uoTSSzd7kQ": "short",
-    "2GK7AgfoQvM": "short",
-    "Ciiw2r_tczY": "short",
-    "Hv8QLn_8Bns": "short",
-    "PAZyE-ezXJ8": "short",
-    "EnAsAmXZv24": "short",
-    "zZ3G5eMpiN8": "short",
-    "537-SU3fNW0": "short",
-    "NNnyXOkU0w8": "short",
-    "vck63LqwW8E": "short",
-    "fn9QHBQbcsw": "short",
-    "rBDexeLZwyg": "long",
-    "PYlp2a78fCI": "short",
     "nXcFAlX1flo": "short",
     "qanhBdnNMNA": "short",
     "TIC_o10R7ms": "short",
@@ -51367,6 +51260,113 @@
     "AfG2l381WjE": "short",
     "A3zcsM52IOg": "short",
     "q2FnZ8T5AVE": "short",
-    "bknDFl65kDk": "short"
+    "bknDFl65kDk": "short",
+    "d4tGCcyJ6uw": "short",
+    "G6LIdJVDWkw": "short",
+    "d6cNRMtthA4": "short",
+    "EazLvlOaFU8": "short",
+    "Fdug_I0bSSE": "short",
+    "agmxh3S-YOc": "short",
+    "XDbiUuVgP10": "short",
+    "jHqWk3vou-M": "short",
+    "_VB1qKaUfjQ": "short",
+    "NHowzrxDWeI": "long",
+    "UkCZTNyORDM": "long",
+    "YQB0E_SEykw": "short",
+    "RYS5ts0rO-0": "short",
+    "3Yem8E_cPeI": "short",
+    "gmnQFu1ERWc": "short",
+    "zd1gt4U-Xho": "short",
+    "rgAaUyPk4PQ": "short",
+    "LS-d0KPB6tQ": "short",
+    "f9eX-DhEc1Y": "short",
+    "YyayhwC3xaY": "short",
+    "V7qQbaMiBV0": "short",
+    "CO5TFSkHWDA": "short",
+    "cRs-cSoE9tw": "short",
+    "Q8ce_ar28bA": "short",
+    "VfMlCz130uI": "short",
+    "hcC_YUnQlxE": "short",
+    "lZ3zj0ZIBcY": "short",
+    "I1ccEQWW53E": "short",
+    "7baFG6z1nh4": "short",
+    "QQAwSgy7a8M": "short",
+    "hVve-kWb5vo": "long",
+    "mLh7almt6i8": "short",
+    "v1NfusUmV9Y": "long",
+    "lLS_o9cV75A": "long",
+    "Kf5Bi7cIGGE": "short",
+    "C0loNgMwlEU": "short",
+    "LBp4BGhNzHQ": "short",
+    "oLscukcf_nQ": "short",
+    "aFAF8oapJH4": "short",
+    "_zsFu5KYkH8": "short",
+    "7Wo1LuhhxAI": "short",
+    "V9v9YLfjP5k": "short",
+    "m1BxMs8MUoQ": "short",
+    "zpEgrD85XV8": "long",
+    "kOup8ESIK8g": "short",
+    "iUKXHP0bXZ4": "long",
+    "vB-L4Z975N4": "long",
+    "MlkvNjNmm7Y": "long",
+    "TnPe_jqIz4Q": "short",
+    "QIMOYa6NQk8": "short",
+    "ZA5ptt2WWCw": "long",
+    "EWR32uFAlW8": "short",
+    "ey_lujc41B8": "long",
+    "oYNQFABsqfw": "short",
+    "ztcuoZx601c": "short",
+    "igzku7spgSI": "short",
+    "2tBysc3oayY": "short",
+    "VWt0JKYoAcc": "short",
+    "uKhanZEXvpM": "short",
+    "wSqGwXz7nnI": "short",
+    "6bwLVbjJbrE": "short",
+    "MfzWO-mB-do": "short",
+    "Y3UqYjgbYMY": "short",
+    "YpbHwnUJcVc": "long",
+    "ecVE0JUamb8": "short",
+    "YlDAjnTwevc": "short",
+    "BQdYOrCDQkI": "short",
+    "1hnlpN0t0EM": "short",
+    "IyC6PWjTQ-g": "short",
+    "Qxg6pbpWElM": "short",
+    "o1hw9BcO3rQ": "short",
+    "4Uyrn8SBTpk": "short",
+    "SfOOntnZHOY": "short",
+    "xKxcfN1wq_4": "short",
+    "EkaDECayA_M": "short",
+    "BYIgzxidX94": "short",
+    "Vl_g27z3cAA": "short",
+    "7_dcv1bR38I": "short",
+    "L8Tk8cJjQiE": "short",
+    "J70gnvD3EpM": "short",
+    "qr6PzprUnjU": "short",
+    "t4oJo8B49kM": "short",
+    "_E-Rdv5BdbY": "short",
+    "ZjVFpTEcuCc": "short",
+    "4w3WWLVDAno": "short",
+    "HtSWeqk-4gE": "short",
+    "cfXIcNDYxWM": "short",
+    "7ge75V93QE4": "short",
+    "2j_gDf9I6QI": "short",
+    "5ej0RWThkfg": "short",
+    "qYgQkX3vfd4": "short",
+    "zdnhqyzvv8I": "short",
+    "Hh28FYeEw04": "short",
+    "HVPXXvh2vBY": "short",
+    "55S7eG15C64": "long",
+    "5FEFqlQPdw8": "short",
+    "H7zWFMgKPJs": "short",
+    "2pPTbC8R5oE": "short",
+    "gDEuzJHQcVU": "short",
+    "RRYd4Fyq1wY": "short",
+    "ojt81cE_Dd0": "short",
+    "N-nuLEixNq0": "short",
+    "KLMHS-ZEckk": "short",
+    "a7OmX0_V9HI": "short",
+    "eg2BuyivZiw": "short",
+    "ALME4QjyWLM": "short",
+    "1yngQUnUp24": "short"
   }
 }
