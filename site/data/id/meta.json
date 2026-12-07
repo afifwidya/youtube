@@ -1,24 +1,24 @@
 {
   "schema": 1,
   "siteName": "Faceless Radar Indonesia",
-  "updatedAt": "2026-12-06T17:50:06.156Z",
+  "updatedAt": "2026-12-07T22:48:01.510Z",
   "breakoutThreshold": 5,
   "breakoutMinViews": 3000,
   "windowDays": 90,
   "quota": {
-    "used": 4748,
+    "used": 4751,
     "budget": 9000,
     "calls": {
       "search": 40,
       "channels": 8,
       "playlistItems": 399,
-      "videos": 341
+      "videos": 344
     }
   },
   "counts": {
     "niches": 25,
     "channels": 953,
-    "videos": 956,
+    "videos": 957,
     "reviewedChannels": 0
   }
 }
