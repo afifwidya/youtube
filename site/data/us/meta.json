@@ -1,24 +1,24 @@
 {
   "schema": 1,
   "siteName": "Faceless Radar",
-  "updatedAt": "2026-12-16T04:20:14.959Z",
+  "updatedAt": "2026-12-16T19:28:37.147Z",
   "breakoutThreshold": 5,
   "breakoutMinViews": 5000,
   "windowDays": 90,
   "quota": {
-    "used": 4760,
+    "used": 4755,
     "budget": 9000,
     "calls": {
       "search": 40,
       "channels": 8,
       "playlistItems": 394,
-      "videos": 358
+      "videos": 353
     }
   },
   "counts": {
     "niches": 71,
-    "channels": 2555,
-    "videos": 2612,
+    "channels": 2559,
+    "videos": 2615,
     "reviewedChannels": 63
   }
 }
