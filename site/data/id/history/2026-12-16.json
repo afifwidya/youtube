@@ -1,0 +1,155 @@
+{
+  "date": "2026-12-16",
+  "niches": {
+    "horor-misteri-nyata": {
+      "opportunity": 75,
+      "breakoutRate": 0.67,
+      "channels": 40,
+      "medianTopOutlier": 10.2
+    },
+    "true-crime-indonesia": {
+      "opportunity": 59,
+      "breakoutRate": 0.55,
+      "channels": 37,
+      "medianTopOutlier": 7.9
+    },
+    "sejarah-nusantara": {
+      "opportunity": 73,
+      "breakoutRate": 0.5,
+      "channels": 40,
+      "medianTopOutlier": 5.2
+    },
+    "sejarah-dunia-perang": {
+      "opportunity": 78,
+      "breakoutRate": 0.69,
+      "channels": 39,
+      "medianTopOutlier": 11.1
+    },
+    "geopolitik-analisis-peta": {
+      "opportunity": 52,
+      "breakoutRate": 0.68,
+      "channels": 38,
+      "medianTopOutlier": 10.9
+    },
+    "studi-kasus-bisnis": {
+      "opportunity": 80,
+      "breakoutRate": 0.65,
+      "channels": 40,
+      "medianTopOutlier": 30.6
+    },
+    "finansial-tips-hemat": {
+      "opportunity": 50,
+      "breakoutRate": 0.34,
+      "channels": 39,
+      "medianTopOutlier": 0
+    },
+    "investasi-saham-reksadana": {
+      "opportunity": 43,
+      "breakoutRate": 0.31,
+      "channels": 38,
+      "medianTopOutlier": 0
+    },
+    "ide-bisnis-side-hustle": {
+      "opportunity": 78,
+      "breakoutRate": 0.78,
+      "channels": 40,
+      "medianTopOutlier": 19.4
+    },
+    "properti-kpr-rumah": {
+      "opportunity": 62,
+      "breakoutRate": 0.42,
+      "channels": 40,
+      "medianTopOutlier": 0
+    },
+    "ai-tools-otomasi": {
+      "opportunity": 77,
+      "breakoutRate": 0.78,
+      "channels": 40,
+      "medianTopOutlier": 13.9
+    },
+    "berita-teknologi-gadget": {
+      "opportunity": 63,
+      "breakoutRate": 0.46,
+      "channels": 39,
+      "medianTopOutlier": 4.5
+    },
+    "cyber-security-hacker": {
+      "opportunity": 74,
+      "breakoutRate": 0.56,
+      "channels": 39,
+      "medianTopOutlier": 8.6
+    },
+    "coding-programming-pemula": {
+      "opportunity": 28,
+      "breakoutRate": 0.17,
+      "channels": 39,
+      "medianTopOutlier": 0
+    },
+    "sains-luar-angkasa": {
+      "opportunity": 63,
+      "breakoutRate": 0.59,
+      "channels": 40,
+      "medianTopOutlier": 13.4
+    },
+    "sains-fenomena-alam": {
+      "opportunity": 78,
+      "breakoutRate": 0.65,
+      "channels": 39,
+      "medianTopOutlier": 17
+    },
+    "fakta-hewan-prasejarah": {
+      "opportunity": 78,
+      "breakoutRate": 0.6,
+      "channels": 38,
+      "medianTopOutlier": 10.8
+    },
+    "psikologi-stoikisme": {
+      "opportunity": 79,
+      "breakoutRate": 0.63,
+      "channels": 40,
+      "medianTopOutlier": 8.6
+    },
+    "motivasi-produktivitas": {
+      "opportunity": 71,
+      "breakoutRate": 0.43,
+      "channels": 38,
+      "medianTopOutlier": 1.4
+    },
+    "animasi-stickman-story": {
+      "opportunity": 69,
+      "breakoutRate": 0.54,
+      "channels": 40,
+      "medianTopOutlier": 6
+    },
+    "top-10-fakta-unik": {
+      "opportunity": 68,
+      "breakoutRate": 0.38,
+      "channels": 40,
+      "medianTopOutlier": 2.9
+    },
+    "lofi-relaksasi-tidur": {
+      "opportunity": 41,
+      "breakoutRate": 0.24,
+      "channels": 38,
+      "medianTopOutlier": 0
+    },
+    "tips-karir-interview": {
+      "opportunity": 45,
+      "breakoutRate": 0.25,
+      "channels": 39,
+      "medianTopOutlier": 0
+    },
+    "wisata-surga-tersembunyi": {
+      "opportunity": 67,
+      "breakoutRate": 0.38,
+      "channels": 40,
+      "medianTopOutlier": 0.6
+    },
+    "resep-masak-pov": {
+      "opportunity": 69,
+      "breakoutRate": 0.85,
+      "channels": 40,
+      "medianTopOutlier": 18.4
+    }
+  }
+}
